@@ -1719,7 +1719,7 @@ els dos canvis.
   una captura nova per a la portada i es comprova que els preus que s'hi
   veuen quadren amb les cartes marcades.
 - **El Word final**, amb la portada 3 i sense la guia ni l'índex
-  comentat (`python tools/munta_entrega.py --final`): 62 pàgines, 53
+  comentat (`python tools/munta_entrega.py --final`): 61 pàgines, 52
   sense els annexos.
 - Entrades **110** a **113** de l'històric, decisió D-025 i repte **20**.
 

@@ -34,11 +34,6 @@ novembre del 2026.
   seu pare en recorden algun de concret, es pot afegir.
 - [ ] **L'enquesta:** falta el text exacte de les preguntes dels dos
   formularis, per a l'annex 1. Ara hi ha una llista resumida.
-- [ ] **El cost de l'eina:** el capítol 22 diu «uns 20 euros al mes, més
-  IVA» i el 21 diu 18 euros, amb la font. Amb l'IVA passa una mica dels 20
-  euros que el projecte s'havia posat de límit, i el treball no ho comenta.
-  Decidir si es diu.
-
 ## El treball escrit
 
 - [ ] **Entrega parcial a la professora.** El Word es genera amb
@@ -59,19 +54,17 @@ novembre del 2026.
   `treball/fonts.md`.
 - [ ] Part II, capítol 12: diu que no consta cap revisió del codi feta per
   una persona. Si algú l'ha mirat, cal dir-ho i apuntar qui i quan.
-- [ ] **Fonts d'informació:** la llista neta és a
-  `treball/fonts-informacio.md`. Queden dues coses per mirar: la piulada de
-  Karpathy no s'ha pogut obrir a X, i del diccionari Collins no s'han
-  comprovat a la font ni la xifra de 24.000 milions de paraules ni la frase
-  «programar per sensacions, no per variables» (capítol 1).
+- [ ] **Fonts d'informació:** la xifra de 24.000 milions de paraules del
+  diccionari Collins (capítol 1) no s'ha pogut comprovar a la font: ve de
+  la premsa. La piulada de Karpathy no es pot obrir a X i es cita per dues
+  pàgines que la copien.
 - [ ] **El document final** es munta amb `python tools/munta_entrega.py
   --final`: porta la portada 3 i no porta la guia ni l'índex comentat. Fa
-  62 pàgines; sense els annexos, 53. S'havia previst no passar de 50. Falta
-  la lectura sencera de l'Edanna i passar-lo a PDF.
+  61 pàgines; sense els annexos, 52. S'havia previst no passar de 50. Falta
+  la lectura sencera de l'Edanna. El PDF es fa des del Word un cop revisat.
 - [ ] Que l'Edanna repassi la Part IV i la faci seva. L'ha redactada la
   IA, amb una passada d'estil per fer-la més planera, i no l'ha revisada
   ningú més.
-- [ ] `docs/planificacio.md`: la Fase 3 hi consta sense tancar.
 - [ ] Una lectura de la Part III feta per algú que no l'hagi escrit. Les
   dues revisions les ha fet la mateixa IA que la va redactar.
 - [ ] El guió (`treball/guio-continguts.md`) numera la Part III del 17 al
@@ -124,6 +117,13 @@ No es faran abans de l'entrega. Van al capítol 24 del treball.
 - Posar els filtres en una columna a l'esquerra.
 
 ## Fet
+
+- [x] *29-11-2026.* El preu de l'eina, igual a tot arreu: 18 euros al mes
+  més IVA (capítols 21, 22 i 26). El capítol 22 diu que amb l'IVA passa
+  una mica del límit de 20 euros.
+- [x] *29-11-2026.* Comprovades les adreces dels serveis de les fonts
+  d'informació. La del Microsoft Forms havia canviat.
+- [x] *29-11-2026.* Fase 3 tancada a `docs/planificacio.md`.
 
 - [x] *29-11-2026.* Omplerts els buits de la Part IV amb les respostes de
   l'Edanna: l'enquesta es va enviar per WhatsApp i Discord a unes trenta

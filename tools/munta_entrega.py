@@ -202,13 +202,18 @@ def afegeix(doc, md, salt=True, a_index=True):
         m = re.match(r"(#{1,3}) (.+)", cap)
         if m:
             nivell = len(m.group(1))
-            if nivell == 1 and (salt or not primer):
-                doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
             nom = m.group(2).strip()
+            pagina_nova = nivell == 1 and (salt or not primer)
             if nivell == 1 and nom == "Portada":
+                if pagina_nova:
+                    doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
                 portada(doc, md)
                 return
             titol(doc, nom, nivell, a_index)
+            if pagina_nova:
+                # El salt va al mateix títol: un paràgraf a part amb el salt
+                # deixava una pàgina en blanc quan l'anterior acabava plena.
+                doc.paragraphs[-1].paragraph_format.page_break_before = True
             if nivell == 1 and nom == "Índex":
                 index_automatic(doc)
                 return
@@ -400,6 +405,18 @@ def munta_md():
     print(f"{desti.relative_to(ARREL)}  ({len(cos.split())} paraules)")
 
 
+def polit(doc):
+    """Les fonts d'informació van alineades a l'esquerra: justificades, les
+    adreces llargues estiren les paraules."""
+    a_fonts = False
+    for p in doc.paragraphs:
+        text = p.text.strip()
+        if p.style.name == "Heading 1":
+            a_fonts = text.startswith("Fonts d'informació")
+        elif a_fonts and not p.style.name.startswith("Heading"):
+            p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+
+
 def numera_pagines(doc, seccio=0):
     """Posa el número de pàgina, centrat, al peu de cada pàgina."""
     from docx.oxml import OxmlElement
@@ -427,6 +444,11 @@ def actualitza_index(desti):
     ordre = (
         "$w = New-Object -ComObject Word.Application; $n = $w.Documents.Count; "
         f"$d = $w.Documents.Open('{desti}'); "
+        # L'índex, amb interlineat senzill: amb l'1,5 omplia dues pàgines
+        # justes i l'última línia buida en feia saltar una en blanc.
+        "foreach ($s in -20,-21) { $e = $d.Styles.Item($s); "
+        "$e.ParagraphFormat.LineSpacingRule = 0; $e.ParagraphFormat.SpaceAfter = 5 }; "
+        "foreach ($t in $d.TablesOfContents) { $t.Update() }; "
         "foreach ($t in $d.TablesOfContents) { $t.Update() }; "
         "$d.Save(); $d.Close(); if ($n -eq 0) { $w.Quit() }"
     )
@@ -479,6 +501,7 @@ def main():
     for i, tros in enumerate(trossos_final() if final else trossos()):
         afegeix(doc, tros, salt=(i > 0), a_index=not tros.lstrip().startswith(fora))
     numera_pagines(doc, seccio=1 if final else 0)
+    polit(doc)
 
     SORTIDA.mkdir(exist_ok=True)
     nom = "Pokedanex-treball-final" if final else "Pokedanex-entrega"

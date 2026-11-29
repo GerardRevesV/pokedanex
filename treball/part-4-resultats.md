@@ -11,7 +11,7 @@
 La taula 1 recull les xifres del projecte. Es van comptar el 29 de novembre
 del 2026.
 
-| | |
+| Què | Quant |
 |---|---|
 | Dies de feina apuntats al diari | 13, entre el 9 d'agost i el 29 de novembre |
 | Sessions de feina | 59 |
@@ -43,8 +43,9 @@ estona, o sigui que aquestes hores són aproximades.
 l'allotjament, les dades de les cartes, els preus i el formulari de
 l'enquesta. En total, 0 €. L'única cosa que es paga és la subscripció de
 l'eina d'intel·ligència artificial, que paga el pare de l'autora. Per a
-aquest projecte es compta la més barata (capítol 21), que surt per uns 20
-euros al mes, més IVA.
+aquest projecte es compta la més barata (capítol 21), que costa 18 euros
+al mes, més IVA. Amb l'IVA passa una mica dels 20 euros que s'havien posat
+de límit.
 
 ## 23. Les proves amb usuaris
 
@@ -68,7 +69,7 @@ els va explicar com funcionava la web.
 El van respondre **33 persones**: 25 en català i 8 en castellà. No es
 demanava el nom.
 
-| | Persones |
+| Qui | Persones |
 |---|---|
 | Col·leccionen cartes Pokémon (4 molt sovint i 14 de tant en tant) | 18 |
 | No en col·leccionen | 15 |
@@ -251,7 +252,7 @@ d'entendre eren les paraules de les cartes, sobretot per als que no en
 col·leccionen.
 
 **És a l'abast.** Sí, amb una cosa pendent. La web és publicada, els
-serveis són gratuïts i l'eina surt per uns 20 euros al mes, més IVA. A
+serveis són gratuïts i l'eina costa 18 euros al mes, més IVA. A
 l'ordinador funciona bé. Al mòbil, alguns no la veien bé. Després dels
 canvis només l'ha provat l'autora al seu telèfon, i hi funcionava.
 

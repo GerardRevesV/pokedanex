@@ -83,10 +83,11 @@ HarperCollins. En anglès. ⚠️ **(Collins Dictionary, 2025)**
 > «Collins' Word of the Year 2025: AI meets authenticity as society shifts»,
 > 6 de novembre del 2025,
 > https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2025/.
-> Confirma que *vibe coding* és la paraula de l'any i en dona una descripció
-> que coincideix amb la del treball. **No s'hi ha comprovat** ni la xifra de
-> 24.000 milions de paraules ni la frase «programming by vibes, not
-> variables», que venen de la premsa. La llista neta de fonts cita el blog.
+> Confirma que *vibe coding* és la paraula de l'any, en dona una descripció
+> que coincideix amb la del treball i porta la frase «It's programming by
+> vibes, not variables». **La xifra de 24.000 milions de paraules no hi
+> surt**: ve de la premsa i continua sense comprovar. La llista neta de
+> fonts cita el blog.
 > La pàgina oficial va respondre un error d'accés. La definició, la frase
 > «programming by vibes, not variables» i el corpus de 24.000 milions de
 > paraules provenen de la cobertura de premsa de l'anunci, i el treball ho

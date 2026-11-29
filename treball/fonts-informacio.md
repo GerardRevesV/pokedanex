@@ -3,10 +3,10 @@
 > ⚠️ **Nota de treball, per esborrar abans del lliurament.** Aquesta és la
 > llista neta, la que va al treball. Les notes de cada font (què se'n cita,
 > què s'ha comprovat i què no) són a `treball/fonts.md`, que no s'entrega.
-> Dues coses per mirar: la piulada de Karpathy no s'ha pogut obrir a X i es
+> Dues coses per saber: la piulada de Karpathy no s'ha pogut obrir a X i es
 > cita a través de dues pàgines que la copien; i del diccionari Collins s'ha
 > llegit l'article del seu blog, però no la pàgina oficial de la paraula de
-> l'any.
+> l'any. Les adreces dels serveis es van comprovar el 29 de novembre.
 
 Les pàgines d'internet es van consultar entre el 3 i el 29 de novembre del
 2026. Entre parèntesis hi ha la manera com cada font surt citada al text.
@@ -103,7 +103,7 @@ GITHUB i GITHUB PAGES. https://github.com i https://pages.github.com
 Servei on es desa el codi i allotjament gratuït de la web. GitHub. En
 anglès.
 
-MICROSOFT FORMS. https://forms.office.com
+MICROSOFT FORMS. https://forms.cloud.microsoft
 Eina per fer formularis, amb què es va fer l'enquesta. Microsoft. Diverses
 llengües.
 
