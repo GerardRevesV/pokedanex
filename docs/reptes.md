@@ -502,3 +502,21 @@ l'ordinador. Una regla general que esborra els marges de tots els elements
 (per partir de zero) també esborrava el marge automàtic que el navegador
 fa servir per centrar els panells. És un bon exemple de com una regla
 pensada per simplificar pot tenir efectes en llocs inesperats.
+
+## 20. Fer la foto a la web que no toca
+
+*2026-11-29*
+
+Per refer les captures del treball calia obrir la web nova en un navegador
+i fotografiar-la. El programa que ho fa va acabar sense cap error i va
+desar les nou imatges. Però eren de la web vella. El projecte té diverses
+còpies a l'ordinador, una per cada conversa que hi treballa, i el servidor
+local, el programa que ensenya la web a l'ordinador mateix, s'havia engegat
+des d'una altra còpia, que encara tenia la versió d'abans de les millores.
+
+Es va veure per una comprovació feta a part: abans de mirar les imatges es
+va demanar al servidor una frase que només té la web nova, i no hi era. És
+el mateix parany del repte 13, amb una altra cara: quan una prova surt bé,
+encara cal comprovar que s'ha provat el que un es pensa. Si les imatges
+s'haguessin donat per bones, el treball hauria ensenyat, com a web
+actual, una web que ja no existeix.

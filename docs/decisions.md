@@ -656,3 +656,29 @@ ampliar la pàgina», però la pàgina ja ocupa tota l'amplada del mòbil i no
 es pot fer més gran sense haver de moure-la de costat.
 
 **Cost:** 0 €.
+
+## D-025 · L'enquesta va al capítol 23, curta, i les xifres antigues es queden amb la seva data
+
+**Data:** 2026-11-29
+
+**Decisió:** l'enquesta i els canvis que en van sortir s'expliquen al
+capítol 23, «Les proves amb usuaris», que ja era a l'índex, després dels
+capítols que ensenyen la web. Ocupa dues o tres pàgines, i el qüestionari,
+les taules i les respostes escrites van a l'annex. Les funcions noves de
+la web (tema clar, brillantor holo, cerca a totes les expansions) no es
+descriuen al capítol 18: s'expliquen al 23, i el 18 hi remet amb una frase.
+A les parts II i III només es canvien les frases que havien deixat de ser
+veritat. Les xifres que portaven data es deixen, i les finals van al
+capítol 22.
+
+**Per què:** l'enquesta és l'única prova de la hipòtesi feta amb gent de
+fora, i la rúbrica puntua les enquestes. Va després de la Part III perquè
+el lector ha de veure la web abans de llegir què se'n criticava. I el
+treball tenia poc marge de pàgines.
+
+**Alternatives considerades:** un capítol nou només per als canvis, que
+hauria obligat a renumerar; posar-ho abans de les captures; i actualitzar
+totes les xifres de les parts II i III, que hauria tocat molt més text ja
+revisat.
+
+**Cost:** 0 €.

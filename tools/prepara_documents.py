@@ -37,7 +37,9 @@ ORDRE = {
         "marc-teoric.md",
         "part-2-metodologia.md",
         "part-3-producte.md",
+        "part-4-resultats.md",
         "glossari.md",
+        "annexos.md",
         "fonts.md",
     ],
     "docs": [

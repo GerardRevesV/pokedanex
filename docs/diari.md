@@ -1681,3 +1681,43 @@ cau del navegador (tenia guardada una versió vella d'un fitxer); es va
 arreglar forçant la recàrrega. En posar la branca al dia, tres fitxers
 tenien conflictes perquè `main` havia avançat; es van resoldre mantenint
 els dos canvis.
+
+## 2026-11-29 — El treball, al dia amb la web nova, i la Part IV
+
+**Què s'ha fet:**
+- Decidit on va l'enquesta: al capítol 23, que ja era a l'índex, després
+  dels capítols que ensenyen la web. Dues o tres pàgines i la resta a
+  l'annex (decisió D-025).
+- **Part III al dia** amb la web d'ara: 22 expansions, fora el control
+  «Marcar», «Cartes que no tinc» en lloc de «Colors», el botó «Canvia
+  d'expansió», i el gest del mòbil que ja no existeix. Les xifres que
+  portaven data s'han deixat amb la seva data.
+- **Les nou captures, refetes.** El programa que les fa ara tria el tema
+  fosc i busca el preu «≈» a totes les expansions. Les dues captures
+  velles de la graella es guarden per ensenyar l'abans i el després.
+- **Part IV escrita** (capítols 22 a 26): què ha costat, l'enquesta, els
+  límits, què ha fet la persona i les conclusions.
+- Capítols 8 i 14 de la Part II: la Fase 3 consta com a feta i les proves
+  amb usuaris ja no surten com a pendents.
+- L'abstract, amb els resultats i la conclusió (241 paraules).
+- **Annexos:** l'enquesta sencera, treta de l'Excel amb un programa, i la
+  llista dels documents del projecte amb l'adreça on es poden llegir.
+- El programa del Word inclou la Part IV i els annexos. El document fa 64
+  pàgines amb la guia, l'índex comentat i els annexos; el cos del treball,
+  unes 49.
+- Entrades **110** i **111** de l'històric, decisió D-025 i repte **20**.
+
+**Eines usades:** Claude Code, Chrome sense finestra (captures), Word (per
+omplir l'índex i comptar pàgines).
+
+**Costos:** 0 € (de subscripció a part).
+
+**Problemes:**
+- La primera tanda de captures va sortir amb la web vella: el servidor
+  local servia una altra còpia del projecte (repte 20).
+- Queden tres buits «PER OMPLIR» que només pot omplir l'Edanna: el cost
+  de la subscripció, com va repartir l'enquesta i la prova amb un telèfon
+  de debò. I falta el text exacte de les preguntes per a l'annex.
+- La Part IV ocupa vuit pàgines i se n'havien previst sis.
+- Les fonts d'informació encara no són al Word: s'han de passar al format
+  definitiu.

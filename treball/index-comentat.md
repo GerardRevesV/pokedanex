@@ -2,10 +2,8 @@
 
 > **Document d'aclariment: no forma part del treball.** És l'índex del
 > treball amb una explicació d'una a tres línies de cada capítol, perquè es
-> vegi d'un cop d'ull què diu cadascun. Les parts I, II i III i el glossari
-> ja estan escrits, en esborrany, i el que hi ha aquí n'és el resum. La Part
-> IV encara no està escrita: el que hi ha aquí és el que cada capítol **ha
-> d'explicar**, i els títols són provisionals.
+> vegi d'un cop d'ull què diu cadascun. Tot el treball està escrit, en
+> esborrany, i el que hi ha aquí n'és el resum.
 
 ## Abans del cos del treball
 
@@ -95,8 +93,9 @@ canvi es fa a part i es revisa abans d'ajuntar-lo amb la resta.
 
 **14. Com es comprova que funciona**
 Com s'ha provat la web: fent-la servir en un navegador, a l'ordinador i en
-una pantalla de mòbil simulada. El capítol diu què no s'ha fet: proves
-automàtiques, proves en un telèfon de debò i proves amb usuaris.
+una pantalla de mòbil simulada. El capítol diu què no es va fer mentre es
+construïa: proves automàtiques, proves en un telèfon de debò i proves amb
+usuaris, que van arribar al final.
 
 **15. Quan la màquina s'equivoca**
 El catàleg d'errors reals del projecte: codi que semblava correcte i no es
@@ -137,16 +136,16 @@ comptes de triar-los a ull.
 Com es posa una web a l'abast de tothom, on està allotjada, com s'actualitza
 sola cada vegada que s'aprova un canvi i què costa: 0 euros.
 
-## Part IV — Resultats i conclusions *(per escriure)*
+## Part IV — Resultats i conclusions *(en esborrany)*
 
 **22. Què ha costat**
 Les xifres del projecte en una taula: temps, sessions de treball, diners i
 mida del que s'ha construït.
 
-**23. Les proves amb usuaris** *(les proves encara no s'han fet)*
-La prova de la hipòtesi: persones que no han participat en el projecte fan
-servir la web per fer unes tasques concretes, i s'apunta què aconsegueixen i
-on s'encallen.
+**23. Les proves amb usuaris**
+La prova de la hipòtesi: una enquesta a 33 persones que no han participat
+en el projecte. Què en pensen, on s'encallen i què s'ha canviat a la web
+arran del que van dir.
 
 **24. Els límits**
 Què no s'ha pogut fer, de què depèn el projecte (una eina de pagament i una
@@ -168,6 +167,7 @@ Les paraules tècniques del treball, explicades en una o dues línies cadascuna.
 **Fonts d'informació** *(fetes per a la Part I)*
 Tot el que s'ha citat, amb l'autor, la data i l'adreça de cada font.
 
-**Annexos** *(per decidir)*
-Material de suport que no compta per al límit de pàgines, com ara fragments
-del diari del projecte o captures de la web.
+**Annexos** *(en esborrany)*
+L'enquesta sencera (les preguntes, totes les taules i les respostes
+escrites) i la llista dels documents del projecte, amb l'adreça on es
+poden llegir.

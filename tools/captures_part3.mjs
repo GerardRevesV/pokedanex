@@ -3,13 +3,14 @@
 // d'exemple fent servir els botons de la mateixa web, i desa les imatges a
 // treball/figures/. Cal tenir el servidor local engegat (port 8000).
 //   node tools/captures_part3.mjs
+// Si el servidor és en un altre port: POKEDANEX_URL=http://localhost:8017/app/
 import { spawn } from "node:child_process";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
-const URL_WEB = "http://localhost:8000/app/";
+const URL_WEB = process.env.POKEDANEX_URL || "http://localhost:8000/app/";
 const SORTIDA = "treball/figures";
 const PORT = 9444;
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -99,6 +100,9 @@ try {
   // Shrouded Fable, la primera expansió del projecte
   await carrega();
   await js("localStorage.setItem('pokedanex.activeSet', 'sv6pt5')");
+  // Totes les figures es fan amb el tema fosc: si no es tria, la web
+  // segueix el de l'aparell i les captures podrien sortir en clar
+  await js("localStorage.setItem('pokedanex.colorScheme', 'fosc')");
   await carrega();
 
   // Col·lecció d'exemple: es prem el «+» de dues de cada tres cartes de les
@@ -136,8 +140,9 @@ try {
   // Un preu marcat amb «≈»: en queden molt pocs, o sigui que es busca la
   // primera carta que en porti, expansió per expansió
   let trobada = null;
-  for (const set of ["sv8", "me1", "me2", "me2pt5", "me3", "me4", "me5",
-    "sv7", "sv8pt5", "sv9", "sv10", "zsv10pt5", "rsv10pt5", "sv6pt5"]) {
+  // Primer Surging Sparks, que és la del peu de la figura 6, i després la resta
+  const totes = await js(`fetch('data/sets.json').then(r => r.json()).then(d => d.sets.map(s => s.id))`);
+  for (const set of ["sv8", ...totes.filter((s) => s !== "sv8")]) {
     await js(`localStorage.setItem('pokedanex.activeSet', '${set}')`);
     await carrega();
     trobada = await js(`(() => {
@@ -163,8 +168,7 @@ try {
   await js("localStorage.setItem('pokedanex.activeSet', 'sv6pt5')");
   await pantalla(390, 844, true);
   await carrega();
-  await clic("#estad-capcalera"); // el panell d'estadístiques, plegat
-  await espera(400);
+  // al mòbil el panell d'estadístiques ja surt plegat
   await desa("fig-mobil-graella");
   await clic('#commutador-vista button[data-vista="album"]');
   await espera(800);
