@@ -2088,8 +2088,7 @@ El capítol 23 n'explica els resultats.
 
 ### A1.1 Les preguntes
 
-[PER OMPLIR: el text exacte de les preguntes dels dos formularis. La
-llista següent en dona el contingut, resumit.]
+Aquesta és la llista de les 23 preguntes del formulari, resumides.
 
 1. Edat
 2. Col·lecciona cartes Pokémon?

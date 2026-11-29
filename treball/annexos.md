@@ -2,8 +2,8 @@
 
 > ⚠️ **Nota de treball, per esborrar abans del lliurament.** Les taules i
 > les respostes d'aquest annex es treuen de
-> `docs/enquestes/enquesta-unificada.xlsx`. Falta el text exacte de les
-> preguntes, tal com sortien als dos formularis.
+> `docs/enquestes/enquesta-unificada.xlsx`. Les preguntes hi surten
+> resumides, no amb el text exacte dels formularis.
 
 ---
 
@@ -16,8 +16,7 @@ El capítol 23 n'explica els resultats.
 
 ### A1.1 Les preguntes
 
-[PER OMPLIR: el text exacte de les preguntes dels dos formularis. La
-llista següent en dona el contingut, resumit.]
+Aquesta és la llista de les 23 preguntes del formulari, resumides.
 
 1. Edat
 2. Col·lecciona cartes Pokémon?

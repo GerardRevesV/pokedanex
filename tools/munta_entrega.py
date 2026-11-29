@@ -6,6 +6,9 @@ internes de treball (les que diuen «per esborrar abans del lliurament») i el
 pressupost de pàgines, que no s'entreguen.
 
 Ús:  python tools/munta_entrega.py         fa el Word, a treball/entrega/
+     python tools/munta_entrega.py --final el treball final: amb la portada
+                                           triada (tools/portades.py) i sense
+                                           la guia ni l'índex comentat
      python tools/munta_entrega.py --md    fa un sol fitxer de text per
                                            revisar, treball/revisio-tot-junt.md
 Cap dels dos es guarda al repositori: es tornen a generar.
@@ -342,6 +345,46 @@ def trossos():
     )
 
 
+def trossos_final():
+    """El treball tal com s'entrega: sense la guia ni l'índex comentat."""
+    pre = seccions_preliminars()
+    return (
+        [pre[nom] for nom in ("Abstract", "Índex", "Presentació", "Introducció")]
+        + [llegeix(f) for f in ("marc-teoric.md", "part-2-metodologia.md",
+                                "part-3-producte.md", "part-4-resultats.md",
+                                "glossari.md", "fonts-informacio.md",
+                                "annexos.md")]
+    )
+
+
+PORTADA_TRIADA = 3
+
+
+def posa_portada(doc):
+    """La portada triada, en una secció pròpia i sense número de pàgina."""
+    from docx.enum.section import WD_SECTION
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import portades
+
+    sec = doc.sections[0]
+    sec.left_margin = sec.right_margin = Cm(2)
+    sec.top_margin = sec.bottom_margin = Cm(1.5)
+    portades.portada(doc, PORTADA_TRIADA, portades.PORTADES[PORTADA_TRIADA - 1],
+                     portades.dades(), etiqueta=False)
+    nova = doc.add_section(WD_SECTION.NEW_PAGE)
+    nova.left_margin = nova.right_margin = Cm(2.5)
+    nova.top_margin = nova.bottom_margin = Cm(2.5)
+    nova.footer.is_linked_to_previous = False
+    # El paràgraf que porta el canvi de secció no ha d'ocupar lloc a la portada
+    for p in doc.paragraphs:
+        if p._p.pPr is not None and p._p.pPr.find(
+                "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}sectPr") is not None:
+            p.paragraph_format.line_spacing = Pt(1)
+            p.paragraph_format.space_after = Pt(0)
+    return nova
+
+
 def munta_md():
     """Un sol fitxer de text amb tot, per llegir-lo i revisar-lo d'una tirada."""
     cap = ("> **Còpia per revisar.** Aquest fitxer es genera sol a partir dels "
@@ -357,12 +400,12 @@ def munta_md():
     print(f"{desti.relative_to(ARREL)}  ({len(cos.split())} paraules)")
 
 
-def numera_pagines(doc):
+def numera_pagines(doc, seccio=0):
     """Posa el número de pàgina, centrat, al peu de cada pàgina."""
     from docx.oxml import OxmlElement
     from docx.oxml.ns import qn
 
-    peu = doc.sections[0].footer.paragraphs[0]
+    peu = doc.sections[seccio].footer.paragraphs[0]
     peu.alignment = WD_ALIGN_PARAGRAPH.CENTER
     for tipus, text in (("begin", None), (None, "PAGE"), ("end", None)):
         r = peu.add_run()
@@ -430,12 +473,16 @@ def main():
 
     # La guia, l'índex i l'índex comentat no surten a l'índex automàtic.
     fora = ("# Guia d'aquesta entrega", "# Índex")
-    for i, tros in enumerate(trossos()):
+    final = "--final" in sys.argv
+    if final:
+        posa_portada(doc)
+    for i, tros in enumerate(trossos_final() if final else trossos()):
         afegeix(doc, tros, salt=(i > 0), a_index=not tros.lstrip().startswith(fora))
-    numera_pagines(doc)
+    numera_pagines(doc, seccio=1 if final else 0)
 
     SORTIDA.mkdir(exist_ok=True)
-    desti = SORTIDA / f"Pokedanex-entrega-{date.today().isoformat()}.docx"
+    nom = "Pokedanex-treball-final" if final else "Pokedanex-entrega"
+    desti = SORTIDA / f"{nom}-{date.today().isoformat()}.docx"
     posa_propietats(doc)
     doc.save(desti)
     actualitza_index(desti)

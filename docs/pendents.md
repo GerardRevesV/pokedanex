@@ -59,19 +59,15 @@ novembre del 2026.
   `treball/fonts.md`.
 - [ ] Part II, capítol 12: diu que no consta cap revisió del codi feta per
   una persona. Si algú l'ha mirat, cal dir-ho i apuntar qui i quan.
-- [ ] **Posar la portada al Word del treball.** S'ha triat la proposta 3,
-  amb la web a la meitat de dalt (`python tools/portades.py 3`). Els preus
-  que s'hi veuen són els de la col·lecció d'exemple i quadren: 4,91 € és el
-  que valen les 30 cartes marcades i 8,75 € el que costarien les 34 que
-  falten del set base.
 - [ ] **Fonts d'informació:** la llista neta és a
   `treball/fonts-informacio.md`. Queden dues coses per mirar: la piulada de
   Karpathy no s'ha pogut obrir a X, i del diccionari Collins no s'han
   comprovat a la font ni la xifra de 24.000 milions de paraules ni la frase
   «programar per sensacions, no per variables» (capítol 1).
-- [ ] **El document final:** treure'n la guia i l'índex comentat, i una
-  lectura sencera de l'Edanna. El cos fa unes 49 pàgines; la Part IV
-  n'ocupa vuit i se n'havien previst sis.
+- [ ] **El document final** es munta amb `python tools/munta_entrega.py
+  --final`: porta la portada 3 i no porta la guia ni l'índex comentat. Fa
+  62 pàgines; sense els annexos, 53. S'havia previst no passar de 50. Falta
+  la lectura sencera de l'Edanna i passar-lo a PDF.
 - [ ] Que l'Edanna repassi la Part IV i la faci seva. L'ha redactada la
   IA, amb una passada d'estil per fer-la més planera, i no l'ha revisada
   ningú més.
