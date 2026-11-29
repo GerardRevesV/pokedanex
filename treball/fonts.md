@@ -57,6 +57,14 @@ En català. ✅ **(ICE Josep Pallach, 2026)**
 **KARPATHY, Andrej.** Publicació a la xarxa social X, 2 de febrer del 2025.
 https://x.com/karpathy/status/1886192184808149383
 En anglès. ⚠️
+> **Comprovació del 29 de novembre del 2026:** X continua sense deixar obrir
+> la piulada. S'ha llegit sencera, amb el mateix text, a la Viquipèdia en
+> anglès i a Simon Willison, «Not all AI-assisted programming is vibe coding
+> (but vibe coding rocks)», 19 de març del 2025,
+> https://simonwillison.net/2025/Mar/19/vibe-coding/. Willison hi diu «6 de
+> febrer», però la data bona és el 2 de febrer: el número de la piulada
+> porta l'hora a dins i dona el 2 de febrer del 2025 a les 23:17 (hora
+> universal).
 > Font primària del terme. **No s'ha pogut obrir des d'aquest entorn**, de
 > manera que el treball cita la transcripció que en fan la Viquipèdia i Ars
 > Technica, en traducció pròpia. Tres fonts independents la reprodueixen
@@ -70,6 +78,15 @@ En anglès. ⚠️
 **COLLINS DICTIONARY.** *Word of the Year 2025*. Novembre del 2025.
 https://www.collinsdictionary.com/woty
 HarperCollins. En anglès. ⚠️ **(Collins Dictionary, 2025)**
+> **Comprovació del 29 de novembre del 2026:** la pàgina oficial continua
+> donant error, però s'ha pogut llegir l'article del blog de Collins,
+> «Collins' Word of the Year 2025: AI meets authenticity as society shifts»,
+> 6 de novembre del 2025,
+> https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2025/.
+> Confirma que *vibe coding* és la paraula de l'any i en dona una descripció
+> que coincideix amb la del treball. **No s'hi ha comprovat** ni la xifra de
+> 24.000 milions de paraules ni la frase «programming by vibes, not
+> variables», que venen de la premsa. La llista neta de fonts cita el blog.
 > La pàgina oficial va respondre un error d'accés. La definició, la frase
 > «programming by vibes, not variables» i el corpus de 24.000 milions de
 > paraules provenen de la cobertura de premsa de l'anunci, i el treball ho

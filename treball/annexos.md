@@ -278,7 +278,7 @@ públic on es desa el codi.
 | Document | Què hi ha | Quant (29-11-2026) |
 |---|---|---|
 | Diari | Què es va fer a cada sessió de feina, amb quines eines, què va costar i quins problemes hi va haver | 59 sessions |
-| Històric | Cada pas nou del projecte, amb un títol i una explicació | 109 entrades |
+| Històric | Cada pas nou del projecte, amb un títol i una explicació | 111 entrades |
 | Decisions | Cada decisió tècnica, amb les alternatives que es van descartar i el motiu | 25 decisions |
 | Reptes | Les dificultats més grosses, explicades en llenguatge planer | 20 reptes |
 | Especificacions | Què havia de fer la web, decidit abans de començar | 1 document |

@@ -46,14 +46,13 @@ marcats en color amb «PER OMPLIR»: són dades que només pot donar l'autora.
 | Part IV. Resultats i conclusions (capítols 22 a 26) | Esborrany | Tres buits «PER OMPLIR» |
 | Glossari | Esborrany | Res de gros |
 | Annexos | Esborrany | El text exacte de les preguntes de l'enquesta |
-| Fonts d'informació | Recollides, no incloses aquí | Passar-les al format definitiu |
+| Fonts d'informació | Esborrany | Dues fonts que no s'han pogut obrir a la pàgina original |
 
 *Taula de guia. Estat de cada apartat el 29 de novembre del 2026.*
 
 ## El que falta per acabar
 
 - Omplir els buits marcats amb «PER OMPLIR».
-- Passar les fonts d'informació al format definitiu i afegir-les.
 - Treure aquesta guia i l'índex comentat, que no van al treball final.
 - Una lectura sencera de l'autora, i comprovar que no passa de 50 pàgines
   sense comptar els annexos.
@@ -186,11 +185,6 @@ def index_automatic(doc):
     camp("separate")
     par.add_run("Per veure l'índex, feu clic aquí amb el botó dret i trieu «Actualitza el camp».")
     camp("end")
-    nota = doc.add_paragraph()
-    escriu(nota, "*Les fonts d'informació encara no hi surten: falta passar-les al "
-                 "format definitiu.*")
-    for r in nota.runs:
-        r.font.size = Pt(10)
 
 
 def afegeix(doc, md, salt=True, a_index=True):
@@ -343,7 +337,8 @@ def trossos():
         + [pre[nom] for nom in ("Presentació", "Introducció")]
         + [llegeix(f) for f in ("marc-teoric.md", "part-2-metodologia.md",
                                 "part-3-producte.md", "part-4-resultats.md",
-                                "glossari.md", "annexos.md")]
+                                "glossari.md", "fonts-informacio.md",
+                                "annexos.md")]
     )
 
 

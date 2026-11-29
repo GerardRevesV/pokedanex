@@ -1705,7 +1705,17 @@ els dos canvis.
 - El programa del Word inclou la Part IV i els annexos. El document fa 64
   pàgines amb la guia, l'índex comentat i els annexos; el cos del treball,
   unes 49.
-- Entrades **110** i **111** de l'històric, decisió D-025 i repte **20**.
+- **Passada d'estil a la Part IV.** Reescrita amb frases més curtes i
+  paraules més senzilles, perquè soni a un treball de 2n de batxillerat i
+  no a un text fet per una màquina. Les dades no canvien. L'Edanna la
+  repassarà.
+- **Fonts d'informació** en net (`treball/fonts-informacio.md`), amb el
+  format que demana l'institut i tres apartats: articles i estudis, webs
+  que fa servir el projecte i documents del projecte. S'ha pogut comprovar
+  la font del diccionari Collins al seu blog.
+- **Vuit propostes de portada** en un Word, numerades, amb un programa nou
+  (`tools/portades.py`), i una imatge amb totes vuit per triar-ne una.
+- Entrades **110** a **113** de l'històric, decisió D-025 i repte **20**.
 
 **Eines usades:** Claude Code, Chrome sense finestra (captures), Word (per
 omplir l'índex i comptar pàgines).
@@ -1719,5 +1729,8 @@ omplir l'índex i comptar pàgines).
   de la subscripció, com va repartir l'enquesta i la prova amb un telèfon
   de debò. I falta el text exacte de les preguntes per a l'annex.
 - La Part IV ocupa vuit pàgines i se n'havien previst sis.
-- Les fonts d'informació encara no són al Word: s'han de passar al format
-  definitiu.
+- La piulada de Karpathy continua sense poder-se obrir a X. Es cita a
+  través de dues pàgines que la copien sencera.
+- A les portades, la imatge de fons sortia desplaçada: el Word la
+  col·locava respecte de la taula del text i no respecte de la pàgina. Es
+  va veure en passar-les a imatge per revisar-les.

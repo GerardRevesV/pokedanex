@@ -125,7 +125,7 @@ seu.
 |---|---|
 | ![Una carta ampliada](figures/fig-zoom.jpg) | ![La llista d'expansions](figures/fig-compendi.jpg) |
 
-Algunes funcions es van afegir al final, arran de l'enquesta: el tema clar,
+Després de l'enquesta s'hi van afegir algunes coses més, com el tema clar,
 la brillantor de les cartes holo i la cerca a totes les expansions.
 S'expliquen al capítol 23.
 
@@ -247,8 +247,8 @@ el **contrast**: com més alt, més es distingeix el text del fons. El mínim
 que demanen és 4,5. Els colors no es van triar a ull: els de 13 de les 14
 expansions que hi havia aleshores es van ajustar per càlcul, i tots van
 quedar força per sobre del mínim, entre 6,2 i 12,5. Les vuit expansions
-afegides al novembre es van comprovar amb la mateixa fórmula i també el
-passen, i el tema clar calcula els seus colors perquè hi arribin. A més, si algú ha configurat el mòbil o
+que es van afegir al novembre també el passen, i el tema clar tria els
+seus colors amb la mateixa fórmula. A més, si algú ha configurat el mòbil o
 l'ordinador perquè es moguin menys coses a la pantalla, la web en fa cas i
 redueix les animacions.
 

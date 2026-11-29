@@ -1683,3 +1683,23 @@ altra feina, però en fa. L'abstract ja diu els resultats. Els annexos
 (`treball/annexos.md`) porten l'enquesta sencera i la llista dels
 documents del projecte. El que no se sap es deixa marcat amb «PER OMPLIR»
 en lloc d'inventar-ho.
+
+## 112. La Part IV amb paraules més senzilles, i les fonts en net
+
+La Part IV s'havia escrit d'una tirada i sonava massa elaborada. Es torna a
+escriure amb frases curtes i paraules corrents, sense canviar cap dada, i
+queda pendent que l'autora la repassi. A part, es fa la llista neta de
+fonts d'informació (`treball/fonts-informacio.md`): la que va al treball,
+sense les notes de comprovació, que es queden a `treball/fonts.md`. Té les
+fonts que cita el text, les webs i serveis que fa servir el projecte i els
+documents del mateix projecte.
+
+## 113. Vuit portades per triar
+
+Un programa nou, `tools/portades.py`, fa un Word amb vuit propostes de
+portada, una per pàgina i numerades. El fons de cada una és un dibuix que
+fa el mateix programa (una graella de cartes, els colors de les 22
+expansions, un full d'àlbum, una captura de la web...) i el text va a
+sobre, de manera que es pot retocar al Word. Les dades surten de la
+portada del treball. Quan se'n triï una, el mateix programa la fa sola i
+sense l'etiqueta del número.

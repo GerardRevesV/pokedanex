@@ -61,13 +61,20 @@ novembre del 2026.
   `treball/fonts.md`.
 - [ ] Part II, capítol 12: diu que no consta cap revisió del codi feta per
   una persona. Si algú l'ha mirat, cal dir-ho i apuntar qui i quan.
-- [ ] **Les fonts d'informació** (`treball/fonts.md`) no són al Word:
-  s'han de passar al format definitiu, sense les notes de verificació.
+- [ ] **Triar la portada** entre les vuit propostes
+  (`python tools/portades.py`; un cop triada, `python tools/portades.py 3`
+  fa la número 3 sola) i posar-la al Word del treball.
+- [ ] **Fonts d'informació:** la llista neta és a
+  `treball/fonts-informacio.md`. Queden dues coses per mirar: la piulada de
+  Karpathy no s'ha pogut obrir a X, i del diccionari Collins no s'han
+  comprovat a la font ni la xifra de 24.000 milions de paraules ni la frase
+  «programar per sensacions, no per variables» (capítol 1).
 - [ ] **El document final:** treure'n la guia i l'índex comentat, i una
   lectura sencera de l'Edanna. El cos fa unes 49 pàgines; la Part IV
   n'ocupa vuit i se n'havien previst sis.
-- [ ] Una lectura de la Part IV feta per algú que no l'hagi escrit. L'ha
-  redactada la IA en una sola sessió i no l'ha revisada ningú més.
+- [ ] Que l'Edanna repassi la Part IV i la faci seva. L'ha redactada la
+  IA, amb una passada d'estil per fer-la més planera, i no l'ha revisada
+  ningú més.
 - [ ] `docs/planificacio.md`: la Fase 3 hi consta sense tancar.
 - [ ] Una lectura de la Part III feta per algú que no l'hagi escrit. Les
   dues revisions les ha fet la mateixa IA que la va redactar.
