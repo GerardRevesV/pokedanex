@@ -32,7 +32,7 @@ càlcul que busqui a quines botigues surt més barat comprar les cartes que
 falten. El cost que dona la web és una suma senzilla dels preus, sense
 despeses d'enviament ni ofertes.
 
-La resta de la llista inicial sí que ha crescut. Avui la web té 14
+La resta de la llista inicial sí que ha crescut. Avui la web té 22
 expansions, s'ha adaptat al mòbil i és publicada a internet. Els capítols
 següents expliquen com.
 
@@ -89,11 +89,8 @@ que es veu en totes les figures és un exemple fet per a les captures, amb
 
 A dalt hi ha els controls. Es pot buscar una carta pel nom o pel número,
 filtrar per raresa, tipus d'energia o categoria, veure només les que es
-tenen o només les que falten, i canviar l'ordre. El control «Marcar»
-serveix per anar de pressa: un cop triada una variant, cada clic sobre una
-carta n'afegeix una còpia, sense haver de buscar el botó «+». El control
-«Colors» permet veure totes les cartes en color, com en un catàleg, encara
-que no es tinguin.
+tenen o només les que falten, i canviar l'ordre. El control «Cartes que
+no tinc» permet veure-les apagades o en color, com en un catàleg.
 
 **Les estadístiques.** És la part que respon a l'encàrrec (figura 2). La
 web suma el preu de les cartes marcades i diu quant valen; suma el de les
@@ -117,16 +114,20 @@ pantalla amb l'àlbum de debò que es té a les mans.
 
 *Figura 3. La vista d'àlbum. Les cartes en gris són les que falten.*
 
-**El zoom i el selector d'expansions.** Quan no s'està marcant, clicar una
-carta l'obre ampliada, per mirar-ne el dibuix i llegir-ne el text (figura
-4). I clicant el
-logotip de dalt s'obre la llista de les 14 expansions, cadascuna amb la
-data en què va sortir i les cartes que se'n tenen (figura 5). En canviar
-d'expansió, la web canvia també de color: cada una té el seu.
+**El zoom i el selector d'expansions.** Clicar una carta l'obre ampliada,
+per mirar-ne el dibuix i llegir-ne el text (figura 4). I amb el botó
+«Canvia d'expansió», a dalt, s'obre la llista de les 22 expansions,
+cadascuna amb la data en què va sortir i les cartes que se'n tenen (figura
+5). En canviar d'expansió, la web canvia també de color: cada una té el
+seu.
 
 | Figura 4. Una carta ampliada | Figura 5. El selector d'expansions |
 |---|---|
 | ![Una carta ampliada](figures/fig-zoom.jpg) | ![La llista d'expansions](figures/fig-compendi.jpg) |
+
+Després de l'enquesta s'hi van afegir algunes coses més, com el tema clar,
+la brillantor de les cartes holo i la cerca a totes les expansions.
+S'expliquen al capítol 23.
 
 ## 19. D'on surten les dades i els preus
 
@@ -191,9 +192,10 @@ preu marcat amb «≈»: les fonts no es posaven d'acord i la web ha triat el
 preu més baix.*
 
 Amb la regla nova, gairebé totes les cartes tenen un preu de Cardmarket
-recent. De les 4.016 peces de les catorze expansions (cada variant d'una
-carta compta com una peça), només 13 surten marcades amb «≈», i cap es
-queda sense preu. Abans de la revisió, n'hi havia més de mil sense preu.
+recent. El 10 de novembre, de les 4.016 peces de les catorze expansions
+que la web tenia aleshores (cada variant d'una carta compta com una peça),
+només 13 sortien marcades amb «≈», i cap es quedava sense preu. Abans de
+la revisió, n'hi havia més de mil sense preu.
 
 La regla també té límits. El pas 3 només funciona si la carta té preu en
 tots dos mercats: si només n'hi ha un i és erroni, no es detecta. I els
@@ -223,8 +225,12 @@ problemes. Els canvis més visibles (figura 7) són aquests:
 - L'àlbum ensenya una pàgina en lloc de dues.
 - Els botons es fan més grans, fins als 44 píxels que es recomanen perquè
   un dit els encerti.
-- El que a l'ordinador es fa amb el clic dret o amb el teclat té un botó
-  propi o un gest: per exemple, mantenir el dit sobre una carta l'amplia.
+- El que a l'ordinador es fa amb el teclat té un botó propi o un gest:
+  per exemple, per passar d'una carta ampliada a la següent es fa lliscar
+  el dit.
+
+El novembre del 2026, arran de l'enquesta, el mòbil es va tornar a revisar
+(capítol 23).
 
 | Figura 7a. La graella en un mòbil | Figura 7b. L'àlbum en un mòbil |
 |---|---|
@@ -239,8 +245,10 @@ Cada expansió té el seu color, i un color bonic pot fer que el text no es
 llegeixi. Unes normes internacionals, les WCAG, ho mesuren amb un número,
 el **contrast**: com més alt, més es distingeix el text del fons. El mínim
 que demanen és 4,5. Els colors no es van triar a ull: els de 13 de les 14
-expansions es van ajustar per càlcul, i tots van quedar força per sobre
-del mínim, entre 6,2 i 12,5. A més, si algú ha configurat el mòbil o
+expansions que hi havia aleshores es van ajustar per càlcul, i tots van
+quedar força per sobre del mínim, entre 6,2 i 12,5. Les vuit expansions
+que es van afegir al novembre també el passen, i el tema clar tria els
+seus colors amb la mateixa fórmula. A més, si algú ha configurat el mòbil o
 l'ordinador perquè es moguin menys coses a la pantalla, la web en fa cas i
 redueix les animacions.
 
@@ -278,4 +286,5 @@ ha de copiar fitxers a mà.
 El cost de l'allotjament és de **0 €**. Tampoc no costen res les dades ni
 les eines de publicació. L'única despesa del projecte és la subscripció de
 l'eina d'intel·ligència artificial, que és de pagament: el pla de pagament
-més barat costa 18 euros al mes si es paga mes a mes (Anthropic, 2026).
+més barat costa 18 euros al mes, més IVA, si es paga mes a mes
+(Anthropic, 2026).

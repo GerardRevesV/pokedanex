@@ -1659,3 +1659,55 @@ Al peu de la pàgina, sota la data de les dades, hi ha ara una frase petita:
 navegador."* Canvia amb l'idioma (català, castellà i anglès). La llei no
 l'exigeix (vegeu l'entrada 108), però explica a qui visita la web on queden
 les seves dades.
+
+## 110. La Part III i les captures, al dia amb la web nova
+
+Després de les millores de l'enquesta, la Part III del treball descrivia
+una web que ja no existia. Es corregeixen les frases que havien deixat de
+ser veritat (les 14 expansions, el control «Marcar», el control «Colors»,
+el logotip per canviar d'expansió i un gest del mòbil) i es tornen a fer
+les nou captures. Les xifres que ja portaven data, com les del 10 de
+novembre, es deixen com estaven: continuen sent veritat, i les finals van
+al capítol 22. El programa de les captures (`tools/captures_part3.mjs`)
+ara tria el tema fosc, perquè la web segueix el de l'aparell i les figures
+podrien sortir en clar.
+
+## 111. La Part IV, l'abstract i els annexos
+
+S'escriu l'última part del treball, `treball/part-4-resultats.md`: què ha
+costat el projecte (capítol 22), l'enquesta i els canvis que en van sortir
+(23), els límits (24), què ha fet la persona (25) i les conclusions (26).
+La hipòtesi es dona per confirmada amb dos matisos: que el resultat és de
+fiar pel mètode i no per la màquina tota sola, i que la persona fa una
+altra feina, però en fa. L'abstract ja diu els resultats. Els annexos
+(`treball/annexos.md`) porten l'enquesta sencera i la llista dels
+documents del projecte. El que no se sap es deixa marcat amb «PER OMPLIR»
+en lloc d'inventar-ho.
+
+## 112. La Part IV amb paraules més senzilles, i les fonts en net
+
+La Part IV s'havia escrit d'una tirada i sonava massa elaborada. Es torna a
+escriure amb frases curtes i paraules corrents, sense canviar cap dada, i
+queda pendent que l'autora la repassi. A part, es fa la llista neta de
+fonts d'informació (`treball/fonts-informacio.md`): la que va al treball,
+sense les notes de comprovació, que es queden a `treball/fonts.md`. Té les
+fonts que cita el text, les webs i serveis que fa servir el projecte i els
+documents del mateix projecte.
+
+## 113. Vuit portades per triar
+
+Un programa nou, `tools/portades.py`, fa un Word amb vuit propostes de
+portada, una per pàgina i numerades. El fons de cada una és un dibuix que
+fa el mateix programa (una graella de cartes, els colors de les 22
+expansions, un full d'àlbum, una captura de la web...) i el text va a
+sobre, de manera que es pot retocar al Word. Les dades surten de la
+portada del treball. Quan se'n triï una, el mateix programa la fa sola i
+sense l'etiqueta del número.
+
+## 114. Dues captures que sortien tallades
+
+La figura de la fitxa d'una carta i la de l'àlbum sortien tallades per
+baix, perquè es fotografiaven amb un tros fora de la pantalla. El programa
+de les captures (`tools/captures_part3.mjs`) ara posa la fitxa sencera a
+la vista abans de fer la foto, i de l'àlbum en retalla només el full, amb
+les nou cartes de cada pàgina.

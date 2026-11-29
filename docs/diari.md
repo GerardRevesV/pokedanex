@@ -1681,3 +1681,81 @@ cau del navegador (tenia guardada una versió vella d'un fitxer); es va
 arreglar forçant la recàrrega. En posar la branca al dia, tres fitxers
 tenien conflictes perquè `main` havia avançat; es van resoldre mantenint
 els dos canvis.
+
+## 2026-11-29 — El treball, al dia amb la web nova, i la Part IV
+
+**Què s'ha fet:**
+- Decidit on va l'enquesta: al capítol 23, que ja era a l'índex, després
+  dels capítols que ensenyen la web. Dues o tres pàgines i la resta a
+  l'annex (decisió D-025).
+- **Part III al dia** amb la web d'ara: 22 expansions, fora el control
+  «Marcar», «Cartes que no tinc» en lloc de «Colors», el botó «Canvia
+  d'expansió», i el gest del mòbil que ja no existeix. Les xifres que
+  portaven data s'han deixat amb la seva data.
+- **Les nou captures, refetes.** El programa que les fa ara tria el tema
+  fosc i busca el preu «≈» a totes les expansions. Les dues captures
+  velles de la graella es guarden per ensenyar l'abans i el després.
+- **Part IV escrita** (capítols 22 a 26): què ha costat, l'enquesta, els
+  límits, què ha fet la persona i les conclusions.
+- Capítols 8 i 14 de la Part II: la Fase 3 consta com a feta i les proves
+  amb usuaris ja no surten com a pendents.
+- L'abstract, amb els resultats i la conclusió (241 paraules).
+- **Annexos:** l'enquesta sencera, treta de l'Excel amb un programa, i la
+  llista dels documents del projecte amb l'adreça on es poden llegir.
+- El programa del Word inclou la Part IV i els annexos. El document fa 64
+  pàgines amb la guia, l'índex comentat i els annexos; el cos del treball,
+  unes 49.
+- **Passada d'estil a la Part IV.** Reescrita amb frases més curtes i
+  paraules més senzilles, perquè soni a un treball de 2n de batxillerat i
+  no a un text fet per una màquina. Les dades no canvien. L'Edanna la
+  repassarà.
+- **Fonts d'informació** en net (`treball/fonts-informacio.md`), amb el
+  format que demana l'institut i tres apartats: articles i estudis, webs
+  que fa servir el projecte i documents del projecte. S'ha pogut comprovar
+  la font del diccionari Collins al seu blog.
+- **Vuit propostes de portada** en un Word, numerades, amb un programa nou
+  (`tools/portades.py`), i una imatge amb totes vuit per triar-ne una.
+- **Portada triada: la 3**, amb la web de debò a la meitat de dalt. Es fa
+  una captura nova per a la portada i es comprova que els preus que s'hi
+  veuen quadren amb les cartes marcades.
+- **El Word final**, amb la portada 3 i sense la guia ni l'índex
+  comentat (`python tools/munta_entrega.py --final`): 61 pàgines, 52
+  sense els annexos.
+- Entrades **110** a **113** de l'històric, decisió D-025 i repte **20**.
+
+**Eines usades:** Claude Code, Chrome sense finestra (captures), Word (per
+omplir l'índex i comptar pàgines).
+
+**Costos:** 0 € (de subscripció a part).
+
+**Problemes:**
+- La primera tanda de captures va sortir amb la web vella: el servidor
+  local servia una altra còpia del projecte (repte 20).
+- Els tres buits «PER OMPLIR» de la Part IV s'han omplert al final de la
+  sessió amb les respostes de l'Edanna. Falta el text exacte de les
+  preguntes de l'enquesta per a l'annex.
+- La Part IV ocupa vuit pàgines i se n'havien previst sis.
+- La piulada de Karpathy continua sense poder-se obrir a X. Es cita a
+  través de dues pàgines que la copien sencera.
+- A les portades, la imatge de fons sortia desplaçada: el Word la
+  col·locava respecte de la taula del text i no respecte de la pàgina. Es
+  va veure en passar-les a imatge per revisar-les.
+
+## 2026-11-30 — Dues captures tallades
+
+**Què s'ha fet:**
+- En revisar el Word, es veu que la figura 6 (la fitxa de la Galvantula)
+  sortia tallada per baix: només s'hi veia la carta i mig nom.
+- La causa: la captura es feia amb la fitxa mig fora de la pantalla. Ara el
+  programa la posa sencera a la vista abans de fotografiar-la.
+- Repassant les altres captures, l'àlbum (figura 3) també tenia la tercera
+  fila tallada. Ara es fotografia l'àlbum sencer.
+- Word final tornat a muntar.
+- Entrada **114** de l'històric.
+
+**Eines usades:** Claude Code, Chrome sense finestra.
+
+**Costos:** 0 € (de subscripció a part).
+
+**Problemes:** les captures s'havien mirat el dia abans, però no totes: la
+de la fitxa no s'havia obert. Ara s'han obert les deu.

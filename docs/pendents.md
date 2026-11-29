@@ -4,7 +4,7 @@ Llista viva del que queda per fer, per decidir o per apuntar. Quan una cosa
 es resol no s'esborra: es passa a «Fet», amb la data, perquè en quedi
 constància per al treball.
 
-*Última actualització: 22 de novembre del 2026.*
+*Última actualització: 29 de novembre del 2026.*
 
 **Dates:** esborrany el 13 de novembre del 2026; entrega final el 30 de
 novembre del 2026.
@@ -32,11 +32,8 @@ novembre del 2026.
   (capítol 14). Els documents del projecte no apunten quins errors va
   trobar ell, i per això el text no n'hi atribueix cap. Si l'Edanna o el
   seu pare en recorden algun de concret, es pot afegir.
-- [ ] **L'enquesta:** com es va repartir, a qui, què se'ls va dir abans de
-  provar la web, si les persones sabien que era per a un treball, i el
-  text exacte de les preguntes dels dos formularis. Fa falta per al
-  capítol 23 i per a l'annex.
-
+- [ ] **L'enquesta:** falta el text exacte de les preguntes dels dos
+  formularis, per a l'annex 1. Ara hi ha una llista resumida.
 ## El treball escrit
 
 - [ ] **Entrega parcial a la professora.** El Word es genera amb
@@ -57,29 +54,17 @@ novembre del 2026.
   `treball/fonts.md`.
 - [ ] Part II, capítol 12: diu que no consta cap revisió del codi feta per
   una persona. Si algú l'ha mirat, cal dir-ho i apuntar qui i quan.
-- [ ] Part II, capítols 8 i 14: diuen que la Fase 3 és oberta i que no hi
-  ha proves amb usuaris ni en telèfons de debò. Amb l'enquesta, 24
-  persones han obert la web amb el seu telèfon. Cal posar-ho al dia, i
-  apuntar també si l'Edanna l'ha oberta al seu mòbil.
-- [ ] **Part III: descriu la web d'abans de les millores de l'enquesta.**
-  Queden desfasats els capítols 16 (14 expansions), 18 (el selector
-  «Marcar», el control «Colors», el logotip per canviar d'expansió), 19
-  (les xifres de les catorze expansions) i 20 (el mòbil i els contrastos),
-  i també l'abstract (línies de codi). Cal decidir què es reescriu.
-- [ ] **Les captures de la Part III** (`treball/figures`) són de la web
-  d'abans. S'han de refer totes amb `node tools/captures_part3.mjs`, i
-  comprovar abans que el programa encara funciona: fa servir controls que
-  ja no hi són.
-- [ ] Part IV, resultats i conclusions: per escriure. El capítol 23 és
-  l'enquesta, amb un apartat sobre què s'ha canviat arran seu.
-- [ ] Abstract: omplir la frase «PENDENT» amb els resultats de l'enquesta
-  i la conclusió, sense passar gaire de 250 paraules.
-- [ ] Annex de l'enquesta: el qüestionari en les dues llengües, les
-  taules i les respostes escrites.
-- [ ] Posar al dia `treball/index-comentat.md` (capítols 14, 18 i 23),
-  `docs/planificacio.md` (Fase 3) i `tools/munta_entrega.py`, que encara
-  no inclou la Part IV.
-- [ ] Glossari: afegir-hi les paraules noves de la Part IV quan s'escrigui.
+- [ ] **Fonts d'informació:** la xifra de 24.000 milions de paraules del
+  diccionari Collins (capítol 1) no s'ha pogut comprovar a la font: ve de
+  la premsa. La piulada de Karpathy no es pot obrir a X i es cita per dues
+  pàgines que la copien.
+- [ ] **El document final** es munta amb `python tools/munta_entrega.py
+  --final`: porta la portada 3 i no porta la guia ni l'índex comentat. Fa
+  61 pàgines; sense els annexos, 52. S'havia previst no passar de 50. Falta
+  la lectura sencera de l'Edanna. El PDF es fa des del Word un cop revisat.
+- [ ] Que l'Edanna repassi la Part IV i la faci seva. L'ha redactada la
+  IA, amb una passada d'estil per fer-la més planera, i no l'ha revisada
+  ningú més.
 - [ ] Una lectura de la Part III feta per algú que no l'hagi escrit. Les
   dues revisions les ha fet la mateixa IA que la va redactar.
 - [ ] El guió (`treball/guio-continguts.md`) numera la Part III del 17 al
@@ -132,6 +117,25 @@ No es faran abans de l'entrega. Van al capítol 24 del treball.
 - Posar els filtres en una columna a l'esquerra.
 
 ## Fet
+
+- [x] *29-11-2026.* El preu de l'eina, igual a tot arreu: 18 euros al mes
+  més IVA (capítols 21, 22 i 26). El capítol 22 diu que amb l'IVA passa
+  una mica del límit de 20 euros.
+- [x] *29-11-2026.* Comprovades les adreces dels serveis de les fonts
+  d'informació. La del Microsoft Forms havia canviat.
+- [x] *29-11-2026.* Fase 3 tancada a `docs/planificacio.md`.
+
+- [x] *29-11-2026.* Omplerts els buits de la Part IV amb les respostes de
+  l'Edanna: l'enquesta es va enviar per WhatsApp i Discord a unes trenta
+  persones; els canvis de després els va decidir ella; i ha obert la web
+  nova al seu mòbil i funcionava bé.
+
+- [x] *29-11-2026.* Part III i glossari, al dia amb la web nova, i les
+  nou captures refetes (entrada 110 de l'històric).
+- [x] *29-11-2026.* Part IV escrita (capítols 22 a 26), abstract amb els
+  resultats, capítols 8 i 14 posats al dia, annexos amb l'enquesta i els
+  documents del projecte, i índex comentat i programa del Word al dia
+  (entrada 111).
 
 - [x] *22-11-2026.* L'Excel unificat de l'enquesta
   (`docs/enquestes/enquesta-unificada.xlsx`) i el programa que el fa

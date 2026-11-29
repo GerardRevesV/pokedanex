@@ -60,7 +60,7 @@ document d'especificacions.
 **Lliurable:** web funcional en local amb totes les funcionalitats de
 l'especificació.
 
-## Fase 3 — Publicació i proves ⬜
+## Fase 3 — Publicació i proves ✅
 
 **Objectiu:** que la web sigui accessible per a tothom des d'Internet.
 
@@ -69,6 +69,11 @@ l'especificació.
 - Provar-la amb usuaris reals (amics, família) i apuntar què cal millorar.
 
 **Lliurable:** URL pública de la web funcionant.
+
+**Tancada el 29 de novembre del 2026.** La web és pública des del 10
+d'agost a https://gerardrevesv.github.io/pokedanex/. La prova amb usuaris
+va ser una enquesta, del 15 al 18 de novembre, amb 33 respostes, i el que
+calia millorar es va fer el 21 i el 22 de novembre.
 
 ## Fase 4 — Treball escrit ⬜
 

@@ -1,11 +1,14 @@
-"""Munta el document d'entrega parcial (Word) a partir dels textos de treball/.
+"""Munta el document d'entrega (Word) a partir dels textos de treball/.
 
 Ajunta, en l'ordre de lectura, una pàgina de guia, els preliminars, l'índex
-comentat, les parts escrites i el glossari. De cada text en treu les notes
+comentat, les quatre parts, el glossari i els annexos. De cada text en treu les notes
 internes de treball (les que diuen «per esborrar abans del lliurament») i el
 pressupost de pàgines, que no s'entreguen.
 
 Ús:  python tools/munta_entrega.py         fa el Word, a treball/entrega/
+     python tools/munta_entrega.py --final el treball final: amb la portada
+                                           triada (tools/portades.py) i sense
+                                           la guia ni l'índex comentat
      python tools/munta_entrega.py --md    fa un sol fitxer de text per
                                            revisar, treball/revisio-tot-junt.md
 Cap dels dos es guarda al repositori: es tornen a generar.
@@ -28,43 +31,34 @@ AMPLE_TEXT = Cm(16)
 
 GUIA = """# Guia d'aquesta entrega
 
-Aquest document recull el que hi ha escrit del treball de recerca fins a
-l'11 de novembre del 2026. És una entrega parcial: tot el que hi ha és en
-esborrany i encara es pot canviar.
+Aquest document recull el treball de recerca tal com és el 29 de novembre
+del 2026. Totes les parts estan escrites. Els buits que queden estan
+marcats en color amb «PER OMPLIR»: són dades que només pot donar l'autora.
 
 | Apartat | Estat | Què hi falta |
 |---|---|---|
 | Portada | Feta | Res |
-| Abstract (en anglès) | Esborrany | La frase de resultats, que depèn de les proves amb usuaris |
-| Índex | Provisional | Els títols de la Part IV poden canviar. Els números de pàgina es posen al final |
-| Índex comentat | Només per a aquesta entrega | No anirà al treball final |
+| Abstract (en anglès) | Esborrany | Res de gros |
+| Índex | Automàtic | Actualitzar-lo al final |
+| Índex comentat | Només per a la revisió | No anirà al treball final |
 | Presentació | Esborrany | Res de gros |
 | Introducció | Esborrany | Res de gros |
 | Part I. Marc teòric (capítols 1 a 5) | Esborrany | Res de gros |
-| Part II. Metodologia (capítols 6 a 15) | Esborrany | Posar-hi les xifres exactes del dia de l'entrega final |
-| Part III. El producte (capítols 16 a 21) | Esborrany | Refer les captures de pantalla amb les dades finals |
-| Part IV. Resultats i conclusions (capítols 22 a 26) | Per escriure | Tot. Depèn de les proves amb usuaris, que encara no s'han fet |
-| Glossari | Esborrany | Afegir-hi les paraules de la Part IV |
-| Fonts d'informació | Recollides, no incloses aquí | Passar-les al format definitiu |
-| Annexos | Per preparar | Triar quins documents del projecte hi van |
+| Part II. Metodologia (capítols 6 a 15) | Esborrany | Res de gros |
+| Part III. El producte (capítols 16 a 21) | Al dia amb la web del 22 de novembre | Res de gros |
+| Part IV. Resultats i conclusions (capítols 22 a 26) | Esborrany | Que l'autora la repassi |
+| Glossari | Esborrany | Res de gros |
+| Annexos | Esborrany | El text exacte de les preguntes de l'enquesta |
+| Fonts d'informació | Esborrany | Dues fonts que no s'han pogut obrir a la pàgina original |
 
-*Taula de guia. Estat de cada apartat l'11 de novembre del 2026.*
-
-## Sobre l'índex comentat
-
-Després de l'índex hi ha un **índex comentat**: el mateix índex, amb dues o
-tres línies que expliquen què diu cada capítol. S'ha afegit només en aquesta
-entrega, perquè es vegi d'un cop d'ull l'estructura de tot el treball,
-també de la part que encara no està escrita. Al treball final no hi serà:
-hi haurà l'índex normal, amb els títols i els números de pàgina.
+*Taula de guia. Estat de cada apartat el 29 de novembre del 2026.*
 
 ## El que falta per acabar
 
-- Fer les proves amb usuaris i escriure la Part IV.
-- Acabar l'abstract amb els resultats.
-- Preparar les fonts d'informació i els annexos.
-- Passar tot el text al format definitiu i comprovar que no passa de 50
-  pàgines.
+- Omplir els buits marcats amb «PER OMPLIR».
+- Treure aquesta guia i l'índex comentat, que no van al treball final.
+- Una lectura sencera de l'autora, i comprovar que no passa de 50 pàgines
+  sense comptar els annexos.
 """
 
 INLINE = re.compile(r"(\*\*\*.+?\*\*\*|\*\*.+?\*\*(?!\*)|\*.+?\*|`.+?`)")
@@ -194,12 +188,6 @@ def index_automatic(doc):
     camp("separate")
     par.add_run("Per veure l'índex, feu clic aquí amb el botó dret i trieu «Actualitza el camp».")
     camp("end")
-    nota = doc.add_paragraph()
-    escriu(nota, "*La Part IV (capítols 22 a 26), les fonts d'informació i els annexos "
-                 "encara no hi surten, perquè no estan escrits. L'índex comentat de les "
-                 "pàgines següents diu què hi anirà.*")
-    for r in nota.runs:
-        r.font.size = Pt(10)
 
 
 def afegeix(doc, md, salt=True, a_index=True):
@@ -214,13 +202,18 @@ def afegeix(doc, md, salt=True, a_index=True):
         m = re.match(r"(#{1,3}) (.+)", cap)
         if m:
             nivell = len(m.group(1))
-            if nivell == 1 and (salt or not primer):
-                doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
             nom = m.group(2).strip()
+            pagina_nova = nivell == 1 and (salt or not primer)
             if nivell == 1 and nom == "Portada":
+                if pagina_nova:
+                    doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
                 portada(doc, md)
                 return
             titol(doc, nom, nivell, a_index)
+            if pagina_nova:
+                # El salt va al mateix títol: un paràgraf a part amb el salt
+                # deixava una pàgina en blanc quan l'anterior acabava plena.
+                doc.paragraphs[-1].paragraph_format.page_break_before = True
             if nivell == 1 and nom == "Índex":
                 index_automatic(doc)
                 return
@@ -351,8 +344,50 @@ def trossos():
         + [llegeix("index-comentat.md")]
         + [pre[nom] for nom in ("Presentació", "Introducció")]
         + [llegeix(f) for f in ("marc-teoric.md", "part-2-metodologia.md",
-                                "part-3-producte.md", "glossari.md")]
+                                "part-3-producte.md", "part-4-resultats.md",
+                                "glossari.md", "fonts-informacio.md",
+                                "annexos.md")]
     )
+
+
+def trossos_final():
+    """El treball tal com s'entrega: sense la guia ni l'índex comentat."""
+    pre = seccions_preliminars()
+    return (
+        [pre[nom] for nom in ("Abstract", "Índex", "Presentació", "Introducció")]
+        + [llegeix(f) for f in ("marc-teoric.md", "part-2-metodologia.md",
+                                "part-3-producte.md", "part-4-resultats.md",
+                                "glossari.md", "fonts-informacio.md",
+                                "annexos.md")]
+    )
+
+
+PORTADA_TRIADA = 3
+
+
+def posa_portada(doc):
+    """La portada triada, en una secció pròpia i sense número de pàgina."""
+    from docx.enum.section import WD_SECTION
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import portades
+
+    sec = doc.sections[0]
+    sec.left_margin = sec.right_margin = Cm(2)
+    sec.top_margin = sec.bottom_margin = Cm(1.5)
+    portades.portada(doc, PORTADA_TRIADA, portades.PORTADES[PORTADA_TRIADA - 1],
+                     portades.dades(), etiqueta=False)
+    nova = doc.add_section(WD_SECTION.NEW_PAGE)
+    nova.left_margin = nova.right_margin = Cm(2.5)
+    nova.top_margin = nova.bottom_margin = Cm(2.5)
+    nova.footer.is_linked_to_previous = False
+    # El paràgraf que porta el canvi de secció no ha d'ocupar lloc a la portada
+    for p in doc.paragraphs:
+        if p._p.pPr is not None and p._p.pPr.find(
+                "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}sectPr") is not None:
+            p.paragraph_format.line_spacing = Pt(1)
+            p.paragraph_format.space_after = Pt(0)
+    return nova
 
 
 def munta_md():
@@ -370,12 +405,24 @@ def munta_md():
     print(f"{desti.relative_to(ARREL)}  ({len(cos.split())} paraules)")
 
 
-def numera_pagines(doc):
+def polit(doc):
+    """Les fonts d'informació van alineades a l'esquerra: justificades, les
+    adreces llargues estiren les paraules."""
+    a_fonts = False
+    for p in doc.paragraphs:
+        text = p.text.strip()
+        if p.style.name == "Heading 1":
+            a_fonts = text.startswith("Fonts d'informació")
+        elif a_fonts and not p.style.name.startswith("Heading"):
+            p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+
+
+def numera_pagines(doc, seccio=0):
     """Posa el número de pàgina, centrat, al peu de cada pàgina."""
     from docx.oxml import OxmlElement
     from docx.oxml.ns import qn
 
-    peu = doc.sections[0].footer.paragraphs[0]
+    peu = doc.sections[seccio].footer.paragraphs[0]
     peu.alignment = WD_ALIGN_PARAGRAPH.CENTER
     for tipus, text in (("begin", None), (None, "PAGE"), ("end", None)):
         r = peu.add_run()
@@ -397,6 +444,11 @@ def actualitza_index(desti):
     ordre = (
         "$w = New-Object -ComObject Word.Application; $n = $w.Documents.Count; "
         f"$d = $w.Documents.Open('{desti}'); "
+        # L'índex, amb interlineat senzill: amb l'1,5 omplia dues pàgines
+        # justes i l'última línia buida en feia saltar una en blanc.
+        "foreach ($s in -20,-21) { $e = $d.Styles.Item($s); "
+        "$e.ParagraphFormat.LineSpacingRule = 0; $e.ParagraphFormat.SpaceAfter = 5 }; "
+        "foreach ($t in $d.TablesOfContents) { $t.Update() }; "
         "foreach ($t in $d.TablesOfContents) { $t.Update() }; "
         "$d.Save(); $d.Close(); if ($n -eq 0) { $w.Quit() }"
     )
@@ -443,12 +495,17 @@ def main():
 
     # La guia, l'índex i l'índex comentat no surten a l'índex automàtic.
     fora = ("# Guia d'aquesta entrega", "# Índex")
-    for i, tros in enumerate(trossos()):
+    final = "--final" in sys.argv
+    if final:
+        posa_portada(doc)
+    for i, tros in enumerate(trossos_final() if final else trossos()):
         afegeix(doc, tros, salt=(i > 0), a_index=not tros.lstrip().startswith(fora))
-    numera_pagines(doc)
+    numera_pagines(doc, seccio=1 if final else 0)
+    polit(doc)
 
     SORTIDA.mkdir(exist_ok=True)
-    desti = SORTIDA / f"Pokedanex-entrega-parcial-{date.today().isoformat()}.docx"
+    nom = "Pokedanex-treball-final" if final else "Pokedanex-entrega"
+    desti = SORTIDA / f"{nom}-{date.today().isoformat()}.docx"
     posa_propietats(doc)
     doc.save(desti)
     actualitza_index(desti)

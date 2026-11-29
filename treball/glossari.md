@@ -41,7 +41,7 @@ de demanar-les a internet cada vegada. (19)
 projecte. (4)
 
 **Expansió.** Una tanda de cartes Pokémon que es publica junta. La web en
-té 14. (9)
+té 22. (9)
 
 **Finestra de context.** Tot el que el model pot tenir al davant en un
 moment donat: la conversa i els fitxers que ha llegit. És gran, però

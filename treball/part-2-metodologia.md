@@ -103,14 +103,15 @@ el mateix 9 d'agost.
 | 0 | Decidir què ha de fer la web | Feta |
 | 1 | Triar les eines i preparar la base | Feta |
 | 2 | Construir la web | Feta |
-| 3 | Publicar-la i provar-la amb usuaris | Oberta |
+| 3 | Publicar-la i provar-la amb usuaris | Feta |
 | 4 | Escriure aquest treball | En curs |
 | 5 | Preparar la presentació | Per fer |
 
 *Taula 2. Les fases del projecte el novembre del 2026.*
 
-La norma no s'ha complert del tot: aquest treball (Fase 4) s'ha començat
-abans de tancar la Fase 3, perquè falten les proves amb usuaris.
+La norma no s'ha complert del tot: aquest treball (Fase 4) es va començar
+abans de tancar la Fase 3, perquè faltaven les proves amb usuaris. Es van
+fer del 15 al 18 de novembre (capítol 23).
 
 **Comparant propostes.** Quan calia triar un disseny, es demanaven tres
 propostes per escrit i se'n triava una.
@@ -297,18 +298,19 @@ sobre cada color de fons es va mesurar amb una fórmula de contrast
 (capítol 20). I els preus es van revisar aplicant la regla de la web a
 totes les cartes i comptant quantes es quedaven sense preu (capítol 19).
 
-Tres coses no s'han fet:
+Mentre es construïa la web, tres coses no es van fer:
 
 - **No hi ha proves automàtiques.** Els programadors solen escriure
   petits programes que comproven sols, a cada canvi, que tot el que
   funcionava continua funcionant. Aquest projecte no en té cap. Cada
   comprovació s'ha fet de nou cada vegada, i el que no es torna a mirar
   no es comprova. L'única cosa automàtica és la publicació de la web.
-- **No consta cap prova en un telèfon de debò.** El mòbil s'ha comprovat
-  amb una pantalla simulada a l'ordinador, que imita l'amplada d'un
-  telèfon.
-- **No consta cap prova amb usuaris.** És la que falta per poder dir si
-  la web és útil, i forma part de la Fase 3, que continua oberta.
+- **Cap prova en un telèfon de debò.** El mòbil es va comprovar amb una
+  pantalla simulada a l'ordinador, que imita l'amplada d'un telèfon. Els
+  primers telèfons de debò van ser els de les persones que van respondre
+  l'enquesta (capítol 23).
+- **Cap prova amb usuaris.** Va arribar al final, amb una enquesta feta
+  del 15 al 18 de novembre del 2026, i s'explica al capítol 23.
 
 Mirar la pantalla continua sent necessari fins i tot quan hi ha càlculs.
 En canviar la regla dels preus, la comprovació per càlcul va sortir bé, i
