@@ -43,7 +43,7 @@ marcats en color amb «PER OMPLIR»: són dades que només pot donar l'autora.
 | Part I. Marc teòric (capítols 1 a 5) | Esborrany | Res de gros |
 | Part II. Metodologia (capítols 6 a 15) | Esborrany | Res de gros |
 | Part III. El producte (capítols 16 a 21) | Al dia amb la web del 22 de novembre | Res de gros |
-| Part IV. Resultats i conclusions (capítols 22 a 26) | Esborrany | Tres buits «PER OMPLIR» |
+| Part IV. Resultats i conclusions (capítols 22 a 26) | Esborrany | Que l'autora la repassi |
 | Glossari | Esborrany | Res de gros |
 | Annexos | Esborrany | El text exacte de les preguntes de l'enquesta |
 | Fonts d'informació | Esborrany | Dues fonts que no s'han pogut obrir a la pàgina original |

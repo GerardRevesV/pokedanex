@@ -32,14 +32,12 @@ novembre del 2026.
   (capítol 14). Els documents del projecte no apunten quins errors va
   trobar ell, i per això el text no n'hi atribueix cap. Si l'Edanna o el
   seu pare en recorden algun de concret, es pot afegir.
-- [ ] **L'enquesta:** com es va repartir, a qui, què se'ls va dir abans de
-  provar la web, si les persones sabien que era per a un treball, i el
-  text exacte de les preguntes dels dos formularis. Hi ha un buit «PER
-  OMPLIR» a l'apartat 23.1 i un altre a l'annex.
-- [ ] **Qui va decidir els canvis de després de l'enquesta** (treure
-  «Marcar», el tema clar...). L'apartat 23.4 ho diu sense subjecte. Si va
-  ser l'Edanna, cal dir-ho allà i al capítol 25.
-- [ ] **El cost de la subscripció:** buit «PER OMPLIR» al capítol 22.
+- [ ] **L'enquesta:** falta el text exacte de les preguntes dels dos
+  formularis, per a l'annex 1. Ara hi ha una llista resumida.
+- [ ] **El cost de l'eina:** el capítol 22 diu «uns 20 euros al mes, més
+  IVA» i el 21 diu 18 euros, amb la font. Amb l'IVA passa una mica dels 20
+  euros que el projecte s'havia posat de límit, i el treball no ho comenta.
+  Decidir si es diu.
 
 ## El treball escrit
 
@@ -130,6 +128,11 @@ No es faran abans de l'entrega. Van al capítol 24 del treball.
 - Posar els filtres en una columna a l'esquerra.
 
 ## Fet
+
+- [x] *29-11-2026.* Omplerts els buits de la Part IV amb les respostes de
+  l'Edanna: l'enquesta es va enviar per WhatsApp i Discord a unes trenta
+  persones; els canvis de després els va decidir ella; i ha obert la web
+  nova al seu mòbil i funcionava bé.
 
 - [x] *29-11-2026.* Part III i glossari, al dia amb la web nova, i les
   nou captures refetes (entrada 110 de l'històric).

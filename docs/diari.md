@@ -1728,9 +1728,9 @@ omplir l'índex i comptar pàgines).
 **Problemes:**
 - La primera tanda de captures va sortir amb la web vella: el servidor
   local servia una altra còpia del projecte (repte 20).
-- Queden tres buits «PER OMPLIR» que només pot omplir l'Edanna: el cost
-  de la subscripció, com va repartir l'enquesta i la prova amb un telèfon
-  de debò. I falta el text exacte de les preguntes per a l'annex.
+- Els tres buits «PER OMPLIR» de la Part IV s'han omplert al final de la
+  sessió amb les respostes de l'Edanna. Falta el text exacte de les
+  preguntes de l'enquesta per a l'annex.
 - La Part IV ocupa vuit pàgines i se n'havien previst sis.
 - La piulada de Karpathy continua sense poder-se obrir a X. Es cita a
   través de dues pàgines que la copien sencera.

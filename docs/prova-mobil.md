@@ -1,6 +1,6 @@
 # Prova de la web amb un telèfon de debò
 
-*22 de novembre del 2026. Estat: **per fer**.*
+*22 de novembre del 2026. Estat: el 29 de novembre l'Edanna diu que ha obert la web nova al seu mòbil i que tot funcionava bé. No consta quin telèfon és ni si va seguir els 14 passos un per un.*
 
 Tot el que s'ha fet per al mòbil s'ha comprovat amb el navegador de
 l'ordinador fent veure que és un telèfon. Hi ha coses que aquesta simulació

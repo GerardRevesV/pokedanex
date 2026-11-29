@@ -19,7 +19,7 @@ marcats en color amb «PER OMPLIR»: són dades que només pot donar l'autora.
 | Part I. Marc teòric (capítols 1 a 5) | Esborrany | Res de gros |
 | Part II. Metodologia (capítols 6 a 15) | Esborrany | Res de gros |
 | Part III. El producte (capítols 16 a 21) | Al dia amb la web del 22 de novembre | Res de gros |
-| Part IV. Resultats i conclusions (capítols 22 a 26) | Esborrany | Tres buits «PER OMPLIR» |
+| Part IV. Resultats i conclusions (capítols 22 a 26) | Esborrany | Que l'autora la repassi |
 | Glossari | Esborrany | Res de gros |
 | Annexos | Esborrany | El text exacte de les preguntes de l'enquesta |
 | Fonts d'informació | Esborrany | Dues fonts que no s'han pogut obrir a la pàgina original |
@@ -1591,14 +1591,9 @@ estona, o sigui que aquestes hores són aproximades.
 **Els diners.** Els serveis que fa servir la web són gratuïts:
 l'allotjament, les dades de les cartes, els preus i el formulari de
 l'enquesta. En total, 0 €. L'única cosa que es paga és la subscripció de
-l'eina d'intel·ligència artificial. La més barata costa 18 euros al mes
-(capítol 21), menys que els 20 euros que s'havien posat de límit.
-
-Aquest projecte no ha tingut una subscripció pròpia. S'ha fet amb la que
-paga el pare de l'autora, que també la fa servir per a altres coses. [PER
-OMPLIR: quina subscripció és i què costa al mes, i si se sap quina part
-n'ha gastat el projecte.] Per això es pot dir què costa l'eina, però no
-què hauria costat aquest projecte si l'hagués pagat tot sol.
+l'eina d'intel·ligència artificial, que paga el pare de l'autora. Per a
+aquest projecte es compta la més barata (capítol 21), que surt per uns 20
+euros al mes, més IVA.
 
 ## 23. Les proves amb usuaris
 
@@ -1612,9 +1607,14 @@ exactament.
 
 L'autora va fer un formulari de 23 preguntes amb Microsoft Forms, en
 català i en castellà. Va estar obert del 15 al 18 de novembre del 2026.
-[PER OMPLIR: com es va repartir (WhatsApp, a classe...), a qui, i què
-se'ls va dir abans de provar la web. I de qui és el compte del Forms.] El
-van respondre **33 persones**: 25 en català i 8 en castellà. No es
+
+L'enllaç el va enviar per WhatsApp i per Discord a unes trenta persones:
+amics, companys, amics d'amics, família i coneguts del seu pare. Els deia
+que estava fent el treball de recerca, que era sobre Pokémon, i els
+demanava que miressin la web i responguessin l'enquesta, que era curta. No
+els va explicar com funcionava la web.
+
+El van respondre **33 persones**: 25 en català i 8 en castellà. No es
 demanava el nom.
 
 | | Persones |
@@ -1678,8 +1678,9 @@ contestava. Per això aquelles vuit respostes no s'han comptat.
 
 ### 23.4 Què s'ha canviat arran de l'enquesta
 
-Després de llegir les respostes es va decidir què s'arreglava. Els dos
-canvis més grans van ser treure el control «Marcar» i afegir un tema clar.
+Després de llegir les respostes, l'autora va decidir què s'arreglava. Els
+dos canvis més grans van ser treure el control «Marcar» i afegir un tema
+clar.
 Tot es va fer entre el 21 i el 22 de novembre. Hi van treballar diverses
 converses alhora (capítol 10) i una altra que les coordinava.
 
@@ -1708,10 +1709,9 @@ una pantalla simulada de 390 píxels d'amplada. Font: elaboració pròpia.*
 
 Cal dir una cosa important. Les notes de l'enquesta són de la web d'abans
 dels canvis. Ningú de fora no ha tornat a provar la d'ara, i per tant no
-se sap si els problemes han quedat arreglats. A més, els canvis del mòbil
-només s'han provat amb una pantalla simulada. [PER OMPLIR: si l'autora fa
-la prova amb un telèfon de debò abans d'entregar, dir aquí quin telèfon i
-què ha vist.]
+se sap si els problemes han quedat arreglats. Els canvis del mòbil es van
+fer amb una pantalla simulada. Després l'autora ha obert la web nova al
+seu telèfon i tot funcionava bé, però és un sol telèfon.
 
 Les preguntes, totes les taules i totes les respostes escrites són a
 l'annex 1.
@@ -1733,7 +1733,7 @@ trobar dos forats de seguretat, però no es pot saber si n'hi ha més.
 **L'enquesta s'ha passat a gent coneguda.** Són persones properes a
 l'autora, i és fàcil que hagin posat una nota més alta. Per això les
 queixes concretes són més de fiar que el 8,7. I la web d'ara encara no
-l'ha provat ningú de fora.
+l'ha provat ningú de fora: només l'autora, al seu mòbil.
 
 **La web depèn d'altres.** Les dades i els preus venen de dos serveis
 gratuïts, que poden fallar o tancar. Un d'ells va fallar moltes vegades el
@@ -1759,8 +1759,10 @@ preguntes i l'autora les contestava.
 
 **Triar.** Moltes vegades hi havia diverses maneres de fer una cosa. La
 màquina les proposava i se'n triava una. Per als dissenys, per exemple,
-es demanaven tres propostes per escrit (capítol 8). El projecte té 25
-decisions apuntades, amb les opcions que es van descartar.
+es demanaven tres propostes per escrit (capítol 8). I després de
+l'enquesta va ser l'autora qui va decidir treure el control «Marcar» en
+lloc d'explicar-lo millor. El projecte té 25 decisions apuntades, amb les
+opcions que es van descartar.
 
 **Provar la web.** Dos dels errors més importants no els va trobar cap
 revisor. Els va trobar l'autora fent servir la web (capítol 15). Quan la
@@ -1798,9 +1800,9 @@ d'entendre eren les paraules de les cartes, sobretot per als que no en
 col·leccionen.
 
 **És a l'abast.** Sí, amb una cosa pendent. La web és publicada, els
-serveis són gratuïts i l'eina més barata costa 18 euros al mes. A
-l'ordinador funciona bé. Al mòbil, alguns no la veien bé, i els canvis que
-s'hi han fet encara no s'han provat en un telèfon de debò.
+serveis són gratuïts i l'eina surt per uns 20 euros al mes, més IVA. A
+l'ordinador funciona bé. Al mòbil, alguns no la veien bé. Després dels
+canvis només l'ha provat l'autora al seu telèfon, i hi funcionava.
 
 Per tant, la hipòtesi **es confirma**, però s'hi han d'afegir dues coses.
 
