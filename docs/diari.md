@@ -1740,3 +1740,22 @@ omplir l'índex i comptar pàgines).
 - A les portades, la imatge de fons sortia desplaçada: el Word la
   col·locava respecte de la taula del text i no respecte de la pàgina. Es
   va veure en passar-les a imatge per revisar-les.
+
+## 2026-11-30 — Dues captures tallades
+
+**Què s'ha fet:**
+- En revisar el Word, es veu que la figura 6 (la fitxa de la Galvantula)
+  sortia tallada per baix: només s'hi veia la carta i mig nom.
+- La causa: la captura es feia amb la fitxa mig fora de la pantalla. Ara el
+  programa la posa sencera a la vista abans de fotografiar-la.
+- Repassant les altres captures, l'àlbum (figura 3) també tenia la tercera
+  fila tallada. Ara es fotografia l'àlbum sencer.
+- Word final tornat a muntar.
+- Entrada **114** de l'històric.
+
+**Eines usades:** Claude Code, Chrome sense finestra.
+
+**Costos:** 0 € (de subscripció a part).
+
+**Problemes:** les captures s'havien mirat el dia abans, però no totes: la
+de la fitxa no s'havia obert. Ara s'han obert les deu.

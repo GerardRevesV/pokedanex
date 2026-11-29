@@ -118,7 +118,12 @@ try {
 
   await desa("fig-graella");
   await desa("fig-estadistiques", "#panell-estad");
+  // La fitxa s'ha de veure sencera a la pantalla: si en queda un tros
+  // per sota, la captura surt tallada
+  await sotaCapcalera("#graella > article:nth-child(2)");
+  await espera(500);
   await desa("fig-carta", "#graella > article:nth-child(2)");
+  await js("scrollTo(0, 0)");
 
   // Comprovació: la suma dels preus de les cartes marcades ha de donar el
   // valor que ensenya el panell, i la de les que falten del set base, el cost
@@ -148,11 +153,15 @@ try {
   await desa("fig-zoom");
   await clic("#zoom-tancar");
 
+  // L'àlbum sencer: amb la pantalla normal la tercera fila quedava tallada
+  await pantalla(1280, 1500, false);
   await clic('#commutador-vista button[data-vista="album"]');
   await espera(800);
   await sotaCapcalera("#album");
-  await desa("fig-album");
+  await espera(400);
+  await desa("fig-album", "#album");
   await clic('#commutador-vista button[data-vista="graella"]');
+  await pantalla(1280, 860, false);
   await js("scrollTo(0, 0)");
 
   await clic("#boto-expansions");

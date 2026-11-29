@@ -1703,3 +1703,11 @@ expansions, un full d'àlbum, una captura de la web...) i el text va a
 sobre, de manera que es pot retocar al Word. Les dades surten de la
 portada del treball. Quan se'n triï una, el mateix programa la fa sola i
 sense l'etiqueta del número.
+
+## 114. Dues captures que sortien tallades
+
+La figura de la fitxa d'una carta i la de l'àlbum sortien tallades per
+baix, perquè es fotografiaven amb un tros fora de la pantalla. El programa
+de les captures (`tools/captures_part3.mjs`) ara posa la fitxa sencera a
+la vista abans de fer la foto, i de l'àlbum en retalla només el full, amb
+les nou cartes de cada pàgina.
