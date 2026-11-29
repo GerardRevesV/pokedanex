@@ -61,9 +61,11 @@ novembre del 2026.
   `treball/fonts.md`.
 - [ ] Part II, capítol 12: diu que no consta cap revisió del codi feta per
   una persona. Si algú l'ha mirat, cal dir-ho i apuntar qui i quan.
-- [ ] **Triar la portada** entre les vuit propostes
-  (`python tools/portades.py`; un cop triada, `python tools/portades.py 3`
-  fa la número 3 sola) i posar-la al Word del treball.
+- [ ] **Posar la portada al Word del treball.** S'ha triat la proposta 3,
+  amb la web a la meitat de dalt (`python tools/portades.py 3`). Els preus
+  que s'hi veuen són els de la col·lecció d'exemple i quadren: 4,91 € és el
+  que valen les 30 cartes marcades i 8,75 € el que costarien les 34 que
+  falten del set base.
 - [ ] **Fonts d'informació:** la llista neta és a
   `treball/fonts-informacio.md`. Queden dues coses per mirar: la piulada de
   Karpathy no s'ha pogut obrir a X, i del diccionari Collins no s'han

@@ -1715,6 +1715,9 @@ els dos canvis.
   la font del diccionari Collins al seu blog.
 - **Vuit propostes de portada** en un Word, numerades, amb un programa nou
   (`tools/portades.py`), i una imatge amb totes vuit per triar-ne una.
+- **Portada triada: la 3**, amb la web de debò a la meitat de dalt. Es fa
+  una captura nova per a la portada i es comprova que els preus que s'hi
+  veuen quadren amb les cartes marcades.
 - Entrades **110** a **113** de l'històric, decisió D-025 i repte **20**.
 
 **Eines usades:** Claude Code, Chrome sense finestra (captures), Word (per

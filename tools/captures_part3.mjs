@@ -120,6 +120,29 @@ try {
   await desa("fig-estadistiques", "#panell-estad");
   await desa("fig-carta", "#graella > article:nth-child(2)");
 
+  // Comprovació: la suma dels preus de les cartes marcades ha de donar el
+  // valor que ensenya el panell, i la de les que falten del set base, el cost
+  const comprova = await js(`(() => { let val = 0, falta = 0, n = 0;
+    for (const a of document.querySelectorAll('#graella > article')) {
+      const num = parseInt(a.querySelector('.carta-numero').textContent);
+      const m = a.querySelector('.carta-preu').textContent.match(/[0-9]+,[0-9]+/);
+      const preu = m ? parseFloat(m[0].replace(',', '.')) : 0;
+      const q = parseInt(a.querySelector('.comptador-valor').textContent) || 0;
+      if (q > 0) { val += preu * q; n++; } else if (num <= 64) falta += preu;
+    }
+    return { cartes: n, valen: val.toFixed(2), costaria: falta.toFixed(2),
+      panell: document.querySelector('#estad-xifres').innerText.replace(/\s+/g, ' ') }; })()`);
+  console.log("comprovació dels preus:", JSON.stringify(comprova));
+
+  // La captura de la portada: el panell d'estadístiques sencer i les cartes
+  await pantalla(1280, 1740, false);
+  await carrega();
+  await js("scrollTo(0, 0)");
+  await espera(500);
+  await desa("fig-portada");
+  await pantalla(1280, 860, false);
+  await carrega();
+
   await clic("#graella > article:nth-child(4) .carta-imatge");
   await espera(500);
   await desa("fig-zoom");

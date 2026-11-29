@@ -96,22 +96,22 @@ def fons_2(cols):
 
 
 def fons_3(cols):
-    """La captura de la web a la meitat de dalt."""
-    im = Image.new("RGB", (W, H), FOSC)
-    cap = Image.open(TREBALL / "figures" / "fig-graella.jpg").convert("RGB")
-    cap = cap.crop((0, 560, cap.width, cap.height))
-    escala = W / cap.width
-    cap = cap.resize((W, round(cap.height * escala)))
-    alt = 820
-    im.paste(cap.crop((0, 0, W, alt)), (0, 0))
-    vel = Image.new("L", (W, alt), 0)
+    """La web de debò a dalt: la capçalera, les estadístiques i les primeres cartes."""
+    # Es dibuixa a l'amplada de la captura (1920) perquè no perdi nitidesa en imprimir
+    e = 1920 / W
+    w, h = 1920, round(H * e)
+    im = Image.new("RGB", (w, h), FOSC)
+    cap = Image.open(TREBALL / "figures" / "fig-portada.jpg").convert("RGB")
+    alt = round(1010 * e)
+    im.paste(cap.crop((0, 0, w, alt)), (0, 0))
+    vel = Image.new("L", (w, alt), 0)
     dv = ImageDraw.Draw(vel)
     for y in range(alt):
-        t = max(0, (y - alt * 0.45) / (alt * 0.55))
-        dv.line([(0, y), (W, y)], fill=round(255 * min(1, t) ** 1.3))
-    im.paste(Image.new("RGB", (W, alt), FOSC), (0, 0), vel)
+        t = max(0, (y - alt * 0.86) / (alt * 0.14))
+        dv.line([(0, y), (w, y)], fill=round(255 * min(1, t) ** 1.2))
+    im.paste(Image.new("RGB", (w, alt), FOSC), (0, 0), vel)
     d = ImageDraw.Draw(im)
-    d.rectangle([110, 900, 200, 910], fill=LILA)
+    d.rectangle([round(118 * e), round(1040 * e), round(208 * e), round(1050 * e)], fill=LILA)
     return im
 
 
@@ -224,8 +224,9 @@ PORTADES = [
          c_tit=BLANC, c_sub=GRISCLAR, c_dades=GRISCLAR, c_accent="BB6CE4", alin="e", v_dades="top"),
     dict(nom="Franja lila", fons=fons_2, files=(1.0, 6.0, 10.0, 9.0), tit="Georgia", cos="Segoe UI",
          c_tit=NEGRE, c_sub=GRIS, c_dades=NEGRE, c_accent="8A45C4", alin="e", v_dades="bottom", sagnat=2.2),
-    dict(nom="La web a la portada", fons=fons_3, files=(1.0, 13.2, 6.8, 5.0), tit="Segoe UI Semibold", cos="Segoe UI",
-         c_tit=BLANC, c_sub=GRISCLAR, c_dades=GRISCLAR, c_accent="BB6CE4", alin="e", v_dades="bottom"),
+    dict(nom="La web a la portada", fons=fons_3, files=(1.0, 15.4, 6.7, 2.9), tit="Segoe UI Semibold", cos="Segoe UI",
+         c_tit=BLANC, c_sub=GRISCLAR, c_dades=BLANC, c_accent="BB6CE4", alin="e", v_dades="bottom", mida_tit=38,
+         dades_en_linia=True),
     dict(nom="Degradat", fons=fons_4, files=(1.0, 7.0, 9.0, 9.0), tit="Segoe UI Light", cos="Segoe UI",
          c_tit=BLANC, c_sub="E8E4F7", c_dades=BLANC, c_accent=BLANC, alin="c", v_dades="bottom"),
     dict(nom="La petició", fons=fons_5, files=(1.0, 10.6, 7.4, 7.0), tit="Segoe UI Semibold", cos="Segoe UI",
