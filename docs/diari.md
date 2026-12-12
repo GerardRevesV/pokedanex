@@ -1681,3 +1681,39 @@ cau del navegador (tenia guardada una versió vella d'un fitxer); es va
 arreglar forçant la recàrrega. En posar la branca al dia, tres fitxers
 tenien conflictes perquè `main` havia avançat; es van resoldre mantenint
 els dos canvis.
+
+## 2026-12-12 — Es comença a pensar la presentació
+
+**Què s'ha fet:**
+- La IA repassa l'estat de la web i llegeix el treball definitiu
+  (30 de novembre) i la rúbrica de l'exposició oral.
+- Primera proposta de presentació per fer amb Canva: 15 diapositives,
+  uns 13 minuts, amb demostració de la web. Queda a
+  `presentacio/proposta-presentacio.md` (entrada **110** de l'històric).
+- Es mira si Canva es pot connectar a la IA: hi ha un connector oficial.
+  Es decideix fer-lo servir; falta donar-hi el permís.
+- Decisions: fons fosc i demostració en directe, amb diapositives de
+  captures de reserva en lloc d'un vídeo.
+- Text de les 15 diapositives i notes (`presentacio/guio-diapositives.md`)
+  i onze captures noves de la web amb un programa nou,
+  `tools/captures_presentacio.mjs` (entrada **111**).
+
+- Canva connectat. La presentació es crea al compte de Canva: 22
+  diapositives, amb les captures i notes per a qui parla (entrada
+  **112**).
+- Guió d'estudi per a l'Edanna, amb les preguntes probables del tribunal
+  i el full per portar a l'exposició (entrada **113**).
+
+**Eines usades:** Claude Code, Canva (pla gratuït, amb el connector).
+
+**Costos:** 0 € (de subscripció a part).
+
+**Problemes:** Canva va generar una presentació amb bon aspecte però amb
+textos i xifres inventats (per exemple, «45 % ho provaria» a la
+diapositiva de l'enquesta) i sense les captures. Es va haver de corregir
+diapositiva per diapositiva. És el mateix que explica el treball: el
+resultat sembla correcte i no ho és, i s'ha de comprovar. A més, les
+captures del treball són de la web d'abans de
+l'enquesta i s'han hagut de fer de noves. El primer intent va fallar
+perquè el servidor local s'havia aturat; en tornar-lo a engegar va anar
+bé.

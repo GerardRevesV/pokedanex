@@ -1659,3 +1659,41 @@ Al peu de la pàgina, sota la data de les dades, hi ha ara una frase petita:
 navegador."* Canvia amb l'idioma (català, castellà i anglès). La llei no
 l'exigeix (vegeu l'entrada 108), però explica a qui visita la web on queden
 les seves dades.
+
+## 110. Primera proposta per a la presentació oral
+
+Amb el treball escrit ja entregat, es comença a pensar la presentació
+davant del tribunal, que es farà amb Canva. La IA llegeix el document
+definitiu i la rúbrica de l'oral i en surt una primera proposta: una
+història en 15 diapositives per a uns 13 minuts, amb la demostració de la
+web al mig, les decisions que cal prendre i les preguntes que
+probablement farà el tribunal. És a `presentacio/proposta-presentacio.md`.
+
+## 111. Guió de les diapositives i captures per a la demostració
+
+Es decideix com serà la presentació: fons fosc com la web i demostració
+en directe feta per l'Edanna. S'escriu el text exacte de les 15
+diapositives, amb notes per a qui parla
+(`presentacio/guio-diapositives.md`). Per si la web no s'obre el dia de
+l'exposició, es preparen set diapositives de reserva amb captures. Les
+captures es fan amb un programa nou, `tools/captures_presentacio.mjs`,
+que obre la web d'ara, hi marca una col·lecció d'exemple i desa les
+imatges a `presentacio/captures/`.
+
+## 112. La presentació, creada a Canva
+
+Es connecta Canva a la IA amb el connector oficial. La IA hi puja set
+captures de la web i demana a Canva una presentació de 22 diapositives
+(15 més 7 de reserva) a partir del guió. El primer resultat tenia bon
+aspecte, però Canva s'havia inventat alguns textos i xifres i no havia
+posat les captures. La IA ho corregeix diapositiva per diapositiva fins
+que el text coincideix amb el guió, hi posa les captures i hi afegeix
+notes per a qui parla. La portada porta un text de mostra en lloc del
+nom, perquè l'Edanna l'ompli.
+
+## 113. Guió d'estudi per a l'exposició
+
+S'escriu `presentacio/guio-estudi.md`: què dir a cada diapositiva amb
+paraules d'exemple, la idea que cal recordar de cadascuna, les preguntes
+que pot fer el tribunal amb respostes curtes i el full de paraules clau
+que es pot portar el dia de l'exposició.
